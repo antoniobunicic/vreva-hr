@@ -15,18 +15,26 @@ import apartmaniImg from '../assets/projects/accommodation/apartmani-bunicic-ful
 import houseLucyImg from '../assets/projects/accommodation/house-lucy-razanac-full.png';
 import otoolesImg from '../assets/projects/accommodation/otooles-full.png';
 import chicoffeeImg from '../assets/projects/chicoffee/chicoffee.png';
+import dentiqueImg from '../assets/projects/dentique/dentique-full.png';
+import perfectflowImg from '../assets/projects/perfectflow/perfectflow-full.png';
+import slavensgardenImg from '../assets/projects/slavensgarden/slavensgarden-full.png';
+import krunaImg from '../assets/projects/kruna/kruna-hero.webp';
 import atronLogo from '../assets/projects/atron/atron.svg';
 import sympowerLogo from '../assets/projects/flexportal/sympower.svg';
 
-const categories = ['featured', 'web', 'software', 'mobile'];
+const categories = ['featured', 'web', 'software', 'mobile', 'creative'];
 
 const projectCategories = {
   patrickboy: ['featured', 'web'],
   chicoffee: ['featured', 'web'],
   vilaistra: ['featured', 'web'],
+  dentique: ['featured', 'web'],
+  perfectflow: ['featured', 'web'],
+  slavensgarden: ['featured', 'web'],
   apartmani: ['featured', 'web'],
   houselucy: ['featured', 'web'],
   otooles: ['featured', 'web'],
+  kruna: ['featured', 'creative'],
   flexportal: ['featured', 'web', 'software'],
   timetable: ['featured', 'software'],
   angler: ['featured', 'mobile'],
@@ -37,7 +45,7 @@ const projectCategories = {
 
 // Software and app projects show illustrations / transparent compositions
 // rather than website screenshots — they sit on the page without a frame.
-const illustrationProjects = new Set(['flexportal', 'timetable', 'angler', 'bonfon', 'thesis', 'smarthome']);
+const illustrationProjects = new Set(['flexportal', 'timetable', 'angler', 'bonfon', 'thesis', 'smarthome', 'kruna']);
 
 const patrickBoyVideo = '/projects/patrick-boy-transferi/hero-patrick-boy.mp4';
 const vilaIstraVideo = '/projects/vila-istra/hero-vila-istra.mp4';
@@ -63,16 +71,20 @@ function Projects() {
     return () => window.removeEventListener('resize', place);
   }, [activeCategory]);
 
-  const projectKeys = ['chicoffee', 'vilaistra', 'patrickboy', 'apartmani', 'houselucy', 'otooles', 'flexportal', 'timetable', 'angler', 'bonfon', 'thesis', 'smarthome'];
+  const projectKeys = ['chicoffee', 'vilaistra', 'patrickboy', 'dentique', 'perfectflow', 'slavensgarden', 'apartmani', 'houselucy', 'otooles', 'kruna', 'flexportal', 'timetable', 'angler', 'bonfon', 'thesis', 'smarthome'];
 
   const inCategory = (category) => projectKeys.filter((key) => projectCategories[key]?.includes(category));
   const filteredProjects = inCategory(activeCategory);
 
   const projectImages = {
     chicoffee: chicoffeeImg,
+    dentique: dentiqueImg,
+    perfectflow: perfectflowImg,
+    slavensgarden: slavensgardenImg,
     apartmani: apartmaniImg,
     houselucy: houseLucyImg,
     otooles: otoolesImg,
+    kruna: krunaImg,
     flexportal: flexportalImg,
     timetable: timetableImg,
     angler: [anglerSS0, anglerSS1, anglerSS4],

@@ -7,7 +7,8 @@
     "featured": "Istaknuto",
     "web": "Web",
     "software": "Softver",
-    "mobile": "Aplikacije"
+    "mobile": "Aplikacije",
+    "creative": "Kreativno"
   },
   "nicheSection": {
     "title": "Nedavni projekti"
@@ -30,6 +31,10 @@
     "mobile": {
       "title": "Mobilne aplikacije",
       "description": "Android aplikacije za zahtjevne domene — od logopedske terapije za djecu do računalnog vida za rješavanje geometrijskih zadataka."
+    },
+    "creative": {
+      "title": "Kreativni projekti",
+      "description": "Vlastite ideje koje razvijamo od koncepta do gotovog proizvoda — dizajn, tisak, webshop i sve između."
     }
   },
   "cards": {
@@ -41,7 +46,22 @@
     "chicoffee": {
       "title": "Webshop za CHI Specialty Coffee",
       "description": "Custom web stranica i webshop za pržionicu specialty kave. Prikaz priče brenda i asortimana zrna uz online kupovinu s košaricom, plaćanjem i dostavom.",
-      "tags": ["Next.js", "Tailwind CSS", "Webshop"]
+      "tags": ["Next.js", "Tailwind CSS", "Webshop", "U izradi"]
+    },
+    "dentique": {
+      "title": "Web stranica za dentalnu polikliniku",
+      "description": "Stranica za polikliniku estetske dentalne medicine Dentique. Miran, elegantan dizajn inspiriran interijerom klinike, prikaz specijalizacija, before/after usporedbe osmijeha i kontakt forma. Stranica je još u izradi.",
+      "tags": ["React", "TypeScript", "Tailwind CSS", "U izradi"]
+    },
+    "perfectflow": {
+      "title": "Web stranica za podopolagačke radove",
+      "description": "Stranica za tvrtku Perfect Flow iz Splita koja izvodi podopolagačke i završne interijerske radove. Pregled usluga, galerija radova s videima, proces rada i brz kontakt telefonom ili WhatsAppom.",
+      "tags": ["Astro", "TypeScript"]
+    },
+    "slavensgarden": {
+      "title": "Web stranica za popločavanje dvorišta",
+      "description": "Stranica za tvrtku Slaven's Garden iz Splita koja popločava dvorišta, terase, prilaze i javne površine. Dizajn izveden iz logotipa, galerija izvedenih radova, provjerene recenzije kupaca i brz upit za ponudu.",
+      "tags": ["Astro", "TypeScript"]
     },
     "apartmani": {
       "title": "Web stranica za apartmane na Cresu",
@@ -62,6 +82,11 @@
       "title": "Web stranica za pansion na Plitvicama",
       "description": "Stranica za obiteljski pansion u blizini Plitvičkih jezera. Prezentacija smještaja i okolne prirode s detaljima o sobama, domaćoj kuhinji i blizini nacionalnog parka.",
       "tags": ["Astro", "Tailwind CSS"]
+    },
+    "kruna": {
+      "title": "Hrvatske navijačke krune",
+      "description": "Naš vlastiti proizvod: navijačka kruna inspirirana krunom iz hrvatskog grba, za tribine, trgove i fan zone uoči Svjetskog prvenstva 2026. Od ideje i dizajna do tiska i webshopa.",
+      "tags": ["Dizajn proizvoda", "Tisak", "Shopify webshop"]
     },
     "flexportal": {
       "title": "Platforma i web portal za balansiranje energetske mreže",
@@ -126,6 +151,21 @@
         "solution": "Izradili smo custom web stranicu s prikazom priče brenda i asortimana zrna te integrirani webshop s košaricom, sigurnim plaćanjem i upravljanjem narudžbama.",
         "outcome": "Brza stranica koja gradi brend i omogućuje direktnu online prodaju kave, bez provizija posrednika."
       },
+      "dentique": {
+        "challenge": "Poliklinici estetske dentalne medicine trebala je stranica koja prenosi miran, premium dojam same klinike i pacijentima daje povjerenje prije prvog dolaska.",
+        "solution": "Gradimo stranicu u Reactu i TypeScriptu s fotografijama stvarnog interijera, prikazom specijalizacija, interaktivnim before/after usporedbama osmijeha i jednostavnom kontakt formom.",
+        "outcome": "Stranica je u završnoj fazi izrade — cilj je da pacijent već na webu osjeti atmosferu klinike i lako se javi za termin."
+      },
+      "perfectflow": {
+        "challenge": "Tvrtki za podopolagačke i interijerske radove iz Splita trebala je stranica koja jasno pokazuje usluge i kvalitetu izvedbe te potiče upite.",
+        "solution": "Izradili smo brzu statičku stranicu u Astru s pregledom usluga, galerijom fotografija i videa izvedenih radova, opisom procesa i istaknutim kontaktom telefonom i WhatsAppom.",
+        "outcome": "Lagana stranica koja se brzo učitava na mobitelu i potencijalnim klijentima na jednom mjestu pokazuje radove i olakšava upit."
+      },
+      "slavensgarden": {
+        "challenge": "Tvrtki za popločavanje iz Splita trebala je stranica koja pokazuje kvalitetu izvedbe i preporuke zadovoljnih kupaca pretvara u nove upite.",
+        "solution": "Izradili smo brzu statičku stranicu u Astru s dizajnom izvedenim iz logotipa: uzorak opločnika i zeleni luk provlače se kroz cijelu stranicu. Uz pregled usluga tu su galerija fotografija izvedenih radova, reference te recenzije prenesene doslovno s Trebam.hr.",
+        "outcome": "Stranica koja na prvi pogled ulijeva povjerenje i omogućuje klijentu da u nekoliko klikova zatraži ponudu, sa svim podacima koje izvođač treba za procjenu."
+      },
       "apartmani": {
         "challenge": "Apartmanima s pogledom na more trebala je stranica koja u nekoliko sekundi uvjeri gosta i vodi ga do upita za rezervaciju.",
         "solution": "Dizajn u mediteranskim tonovima s interaktivnom galerijom, prikazom svakog apartmana i integriranom Google Maps lokacijom, sve optimizirano za mobitel.",
@@ -140,6 +180,24 @@
         "challenge": "Obiteljskom pansionu kraj Plitvica trebala je stranica koja ističe blizinu nacionalnog parka i domaću ponudu.",
         "solution": "Napravili smo pregledan prikaz soba, domaće kuhinje i okolne prirode uz jasne informacije za goste koji planiraju posjet parku.",
         "outcome": "Stranica koja gostima daje sve odgovore na jednom mjestu i potiče direktan kontakt s pansionom."
+      },
+      "kruna": {
+        "tagsLabel": "Što smo radili",
+        "sections": [
+          {
+            "title": "Ideja",
+            "text": "U hrvatskom grbu imamo krunu — a ne nosimo ju. Kockice s ponosom nosimo već desetljećima i ostaju naš znak, ali kruna iznad njih, u istom grbu, dosad nije našla svoje mjesto na tribini. Zato smo je odlučili prenijeti s grba na glave navijača."
+          },
+          {
+            "title": "Kruna",
+            "text": "Šiljci krune nose povijesne grbove iz krune hrvatskog grba — najstariji hrvatski grb, Dubrovnik, Dalmaciju, Istru i Slavoniju. Kruna je od kartona, duga 600 mm i visoka 128 mm, a sastavlja se u par sekundi pomoću samoljepljive trake. Za dječju veličinu dovoljno je odrezati jedan šiljak."
+          },
+          {
+            "title": "Od skice do trgovine",
+            "text": "Krunu smo osmislili i dizajnirali od nule — od prvih skica i nekoliko varijanti oblika do pripreme za tisak. Za prodaju smo izradili webshop na kruna.vreva.hr sa Shopify naplatom i dostavom u cijeloj Europskoj uniji. Krune se prodaju u pakiranjima od 3, 10 i 50 komada, a trgovine i navijački štandovi mogu ih naručiti i na veliko.",
+            "siteShot": true
+          }
+        ]
       },
       "flexportal": {
         "challenge": "Sympower je razvijao vlastitu platformu za balansiranje energetske mreže — kompleksan sustav s više tipova korisnika, klijenata i resursa.",

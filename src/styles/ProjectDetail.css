@@ -21,12 +21,6 @@
   color: var(--color-text-muted);
 }
 
-.pd-wip {
-  padding: 0.25rem 0.55rem;
-  background: var(--color-accent);
-  color: var(--color-on-accent);
-}
-
 /* Large visual — same frame as the /projekti cards */
 .pd-showcase-section {
   padding-bottom: 7rem;
@@ -76,6 +70,32 @@
 
 .pd-showcase-section + .pd-gallery-section {
   margin-top: -5rem;
+}
+
+/* Website screenshot inside a text section — same frame as the showcase,
+   sized to the text column, links to the live site */
+.pd-section-shot {
+  display: block;
+  max-width: 40rem;
+  margin-top: 2.5rem;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: 6px;
+  border: 1px solid var(--color-border);
+  background: var(--color-background2);
+}
+
+.pd-section-shot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pd-section-shot:hover img {
+  transform: scale(1.03);
 }
 
 .pd-gallery {

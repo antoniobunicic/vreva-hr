@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useTranslation } from 'react-i18next';
 import { slugByKey } from '../data/projects';
 import LazyVideo from './LazyVideo';
+import WipLabel, { WIP_LABELS } from './WipLabel';
 
 // Default `sizes` fits the two-up grid on /projekti (cards top out at ~700px
 // inside the 1440px container); narrower placements pass their own.
@@ -95,7 +96,10 @@ function ProjectCard({ projectKey, projectImage, projectVideo, clientLogo, scrol
   const slug = slugByKey[projectKey];
 
   const inner = (
-    <div className={`project-card ${!projectImage && !projectVideo ? 'no-image' : ''} ${isAngler ? 'angler-multi-image' : ''}`}>
+    <div
+      className={`project-card ${!projectImage && !projectVideo ? 'no-image' : ''} ${isAngler ? 'angler-multi-image' : ''}`}
+      data-project={projectKey}
+    >
       {projectVideo && (
         <div className="project-image project-video">
           <LazyVideo src={projectVideo} />
@@ -134,28 +138,20 @@ function ProjectCard({ projectKey, projectImage, projectVideo, clientLogo, scrol
       <div className="project-content">
           {(() => {
             const allTags = t(`cards.${projectKey}.tags`, { returnObjects: true });
-            const wipLabels = ['U izradi', 'In development'];
-            const wipTag = allTags.find((tag) => wipLabels.includes(tag));
-            const otherTags = allTags.filter((tag) => !wipLabels.includes(tag));
+            const wipTag = allTags.find((tag) => WIP_LABELS.includes(tag));
+            const otherTags = allTags.filter((tag) => !WIP_LABELS.includes(tag));
             return (
               <>
-                <h3 className="project-title">
-                  {t(`cards.${projectKey}.title`)}
-                  {wipTag && (
-                    <span className="project-wip-badge">
-                      <span className="project-wip-dot" aria-hidden="true" />
-                      {wipTag}
-                    </span>
-                  )}
-                </h3>
+                <h3 className="project-title">{t(`cards.${projectKey}.title`)}</h3>
                 {clientLogo && (
                   <div className="project-client-logo">
                     <Image src={clientLogo} alt="Client logo" />
                   </div>
                 )}
                 <p className="project-description">{t(`cards.${projectKey}.description`)}</p>
-                {otherTags.length > 0 && (
+                {(wipTag || otherTags.length > 0) && (
                   <div className="project-tags">
+                    {wipTag && <WipLabel label={wipTag} className="project-tag project-tag--wip" />}
                     {otherTags.map((tag, index) => (
                       <span key={index} className="project-tag">{tag}</span>
                     ))}

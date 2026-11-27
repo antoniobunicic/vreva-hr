@@ -24,7 +24,7 @@
       ]
     },
     "ai": {
-      "title": "AI integracija u poslovanje",
+      "title": "AI automatizacija i integracija u poslovanje",
       "description": "AI chatbotovi, automatizacija procesa i umjetna inteligencija prilagođena vašem poslovanju.",
       "capabilities": [
         "AI chatbot za web stranicu",
@@ -65,7 +65,7 @@
   "dropdown": {
     "webdev": "Izrada web stranica",
     "fullstack": "Razvoj softvera",
-    "ai": "AI integracija",
+    "ai": "AI automatizacija i integracija",
     "leadership": "IT savjetovanje"
   },
   "detail": {
@@ -795,7 +795,7 @@
       }
     },
     "ai": {
-      "hero": "AI integracija u poslovanje",
+      "hero": "AI automatizacija i integracija u poslovanje",
       "lead": "Umjetna inteligencija tamo gdje vam stvarno štedi vrijeme i novac — povezana s alatima koje već koristite.",
       "offer": {
         "title": "Što možemo uvesti",

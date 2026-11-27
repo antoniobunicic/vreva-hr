@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { useTranslation } from 'react-i18next';
 import { projects, getProjectByKey } from '../data/projects';
 import LazyVideo from '../components/LazyVideo';
+import WipLabel, { WIP_LABELS } from '../components/WipLabel';
 
 // Large project visual: the video, or the first gallery image, in the same
 // framed 16:10 box as the /projekti cards. Illustrations and app shots sit
@@ -92,9 +93,17 @@ function ProjectDetailPage({ projectKey }) {
   const title = t(`cards.${projectKey}.title`);
   const description = t(`cards.${projectKey}.description`);
   const allTags = t(`cards.${projectKey}.tags`, { returnObjects: true });
-  const wipLabels = ['U izradi', 'In development'];
-  const tags = Array.isArray(allTags) ? allTags.filter((tag) => !wipLabels.includes(tag)) : [];
-  const wipTag = Array.isArray(allTags) ? allTags.find((tag) => wipLabels.includes(tag)) : null;
+  const tags = Array.isArray(allTags) ? allTags.filter((tag) => !WIP_LABELS.includes(tag)) : [];
+  const wipTag = Array.isArray(allTags) ? allTags.find((tag) => WIP_LABELS.includes(tag)) : null;
+
+  // Most projects tell their story as challenge / solution / outcome. A project
+  // can instead give its own `sections` (title + text) and its own label for
+  // the tag row — e.g. a product rather than client work.
+  const customSections = t(`detail.items.${projectKey}.sections`, { returnObjects: true });
+  const sections = Array.isArray(customSections)
+    ? customSections
+    : ['challenge', 'solution', 'outcome'].map((key) => ({ title: l(key), text: d(key) }));
+  const tagsLabel = t(`detail.items.${projectKey}.tagsLabel`, { defaultValue: l('tech') });
 
   // A set of portrait app screens reads best side by side, so skip the big
   // single visual and show them all in the gallery row.
@@ -117,7 +126,7 @@ function ProjectDetailPage({ projectKey }) {
         </nav>
         {wipTag && (
           <p className="pd-meta">
-            <span className="pd-wip">{wipTag}</span>
+            <WipLabel label={wipTag} />
           </p>
         )}
         <h1 className="sl-title sl-title--long">{title}</h1>
@@ -139,7 +148,7 @@ function ProjectDetailPage({ projectKey }) {
           </div>
           {tags.length > 0 && (
             <div className="pd-fact">
-              <dt>{l('tech')}</dt>
+              <dt>{tagsLabel}</dt>
               <dd>{tags.join(' · ')}</dd>
             </div>
           )}
@@ -156,10 +165,18 @@ function ProjectDetailPage({ projectKey }) {
       {!portraitSet && <Showcase project={project} title={title} />}
       <Gallery project={project} title={title} label={l('gallery')} includeFirst={portraitSet} />
 
-      {['challenge', 'solution', 'outcome'].map((key) => (
-        <section key={key} className="sl-section container">
-          <h2 className="sl-section-title">{l(key)}</h2>
-          <p className="sl-body pd-body">{d(key)}</p>
+      {sections.map((section) => (
+        <section key={section.title} className="sl-section container">
+          <h2 className="sl-section-title">{section.title}</h2>
+          <div>
+            <p className="sl-body pd-body">{section.text}</p>
+            {/* A section marked `siteShot` shows the project's website below its text */}
+            {section.siteShot && project.siteShot && (
+              <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="pd-section-shot">
+                <Image src={project.siteShot} alt={project.liveUrl.replace(/^https?:\/\//, '')} sizes="(max-width: 768px) 100vw, 640px" />
+              </a>
+            )}
+          </div>
         </section>
       ))}
 

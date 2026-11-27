@@ -15,15 +15,21 @@ import anglerSS0 from '../assets/projects/angler/SS0.jpg';
 import anglerSS1 from '../assets/projects/angler/SS1.jpg';
 import anglerSS4 from '../assets/projects/angler/SS4.jpg';
 import chicoffeeImg from '../assets/projects/chicoffee/chicoffee.png';
+import dentiqueImg from '../assets/projects/dentique/dentique-full.png';
+import perfectflowImg from '../assets/projects/perfectflow/perfectflow-full.png';
+import krunaImg from '../assets/projects/kruna/kruna-hero.webp';
 
 const patrickBoyVideo = '/projects/patrick-boy-transferi/hero-patrick-boy.mp4';
 const vilaIstraVideo = '/projects/vila-istra/hero-vila-istra.mp4';
 
 const projectImages = {
   chicoffee: chicoffeeImg,
+  dentique: dentiqueImg,
+  perfectflow: perfectflowImg,
   apartmani: apartmaniImg,
   houselucy: houseLucyImg,
   otooles: otoolesImg,
+  kruna: krunaImg,
   flexportal: flexportalImg,
   timetable: timetableImg,
   angler: [anglerSS0, anglerSS1, anglerSS4],
@@ -42,14 +48,15 @@ const clientLogos = {
 
 const sections = [
   { key: 'accommodation', projects: ['vilaistra', 'apartmani', 'houselucy', 'otooles'] },
-  { key: 'taxi', projects: ['chicoffee', 'patrickboy'] },
+  { key: 'taxi', projects: ['dentique', 'chicoffee', 'patrickboy', 'perfectflow'] },
   { key: 'software', projects: ['flexportal', 'timetable'] },
   { key: 'mobile', projects: ['bonfon', 'angler'] },
+  { key: 'creative', projects: ['kruna'] },
 ];
 
 // Software and app projects use illustrations / transparent compositions —
 // they sit on the page without a frame (same rule as /projekti).
-const illustrationProjects = new Set(['flexportal', 'timetable', 'angler', 'bonfon']);
+const illustrationProjects = new Set(['flexportal', 'timetable', 'angler', 'bonfon', 'kruna']);
 
 // Editorial sticky layout: the left column (counter, category, description)
 // stays pinned while the projects scroll normally on the right. The active

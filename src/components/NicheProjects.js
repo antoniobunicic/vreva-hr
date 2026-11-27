@@ -5,11 +5,16 @@ import apartmaniImg from '../assets/projects/accommodation/apartmani-bunicic-ful
 import houseLucyImg from '../assets/projects/accommodation/house-lucy-razanac-full.png';
 import otoolesImg from '../assets/projects/accommodation/otooles-full.png';
 import chicoffeeImg from '../assets/projects/chicoffee/chicoffee.png';
+import dentiqueImg from '../assets/projects/dentique/dentique-full.png';
+import perfectflowImg from '../assets/projects/perfectflow/perfectflow-full.png';
+import slavensgardenImg from '../assets/projects/slavensgarden/slavensgarden-full.png';
 
 const nicheProjectKeys = {
   apartmani: ['apartmani', 'houselucy', 'otooles'],
   ugostiteljstvo: ['chicoffee'],
   prijevoz: ['patrickboy'],
+  poliklinike: ['dentique'],
+  obrtnici: ['perfectflow', 'slavensgarden'],
 };
 
 const projectImages = {
@@ -17,6 +22,9 @@ const projectImages = {
   houselucy: houseLucyImg,
   otooles: otoolesImg,
   chicoffee: chicoffeeImg,
+  dentique: dentiqueImg,
+  perfectflow: perfectflowImg,
+  slavensgarden: slavensgardenImg,
 };
 
 const projectVideos = {

@@ -7,7 +7,8 @@
     "featured": "Featured",
     "web": "Web",
     "software": "Software",
-    "mobile": "Apps"
+    "mobile": "Apps",
+    "creative": "Creative"
   },
   "nicheSection": {
     "title": "Recent Projects"
@@ -30,6 +31,10 @@
     "mobile": {
       "title": "Mobile apps",
       "description": "Android apps for demanding domains — from speech therapy for children to computer vision for solving geometry problems."
+    },
+    "creative": {
+      "title": "Creative projects",
+      "description": "Our own ideas, developed from concept to finished product — design, print, webshop and everything in between."
     }
   },
   "cards": {
@@ -41,7 +46,22 @@
     "chicoffee": {
       "title": "Webshop for CHI Specialty Coffee",
       "description": "Custom website and webshop for a specialty coffee roaster. Showcases the brand story and range of beans alongside online shopping with cart, checkout and delivery.",
-      "tags": ["Next.js", "Tailwind CSS", "Webshop"]
+      "tags": ["Next.js", "Tailwind CSS", "Webshop", "In development"]
+    },
+    "dentique": {
+      "title": "Dental Clinic Website",
+      "description": "Website for Dentique, an esthetic dental clinic. Calm, elegant design inspired by the clinic's interior, with specialties, before/after smile comparisons and a contact form. Site is still under development.",
+      "tags": ["React", "TypeScript", "Tailwind CSS", "In development"]
+    },
+    "perfectflow": {
+      "title": "Flooring Company Website",
+      "description": "Website for Perfect Flow, a Split-based company specializing in flooring and interior finishing work. Services overview, a project gallery with videos, the work process and quick contact by phone or WhatsApp.",
+      "tags": ["Astro", "TypeScript"]
+    },
+    "slavensgarden": {
+      "title": "Paving Contractor Website",
+      "description": "Website for Slaven's Garden, a Split-based contractor paving yards, terraces, driveways and public spaces. Design built from the company logo, a gallery of completed work, verified customer reviews and a quick quote request.",
+      "tags": ["Astro", "TypeScript"]
     },
     "apartmani": {
       "title": "Seaside Apartments Website — Cres",
@@ -63,10 +83,15 @@
       "description": "Website for a family-run guest house near Plitvice Lakes National Park. Showcases accommodation and surrounding nature with details on rooms, homemade cuisine, and proximity to the park.",
       "tags": ["Astro", "Tailwind CSS"]
     },
+    "kruna": {
+      "title": "Croatian Fan Crowns",
+      "description": "Our own product: a fan crown inspired by the crown on the Croatian coat of arms, made for stadiums, squares and fan zones ahead of the 2026 World Cup. From idea and design to print and webshop.",
+      "tags": ["Product design", "Print", "Shopify webshop"]
+    },
     "flexportal": {
       "title": "Energy Grid Balancing Platform & Web Portal",
       "description": "Worked on a web portal built using TypeScript and React.js. Features include user and customer management, white-labeling, resource activation tracking, settings, and reporting.",
-      "tags": ["React", "TypeScript", "Material UI", "Kotlin", "Pulsar" ,"AWS"]
+      "tags": ["React", "TypeScript", "Material UI", "Kotlin", "Pulsar", "AWS"]
     },
     "timetable": {
       "title": "Timetable Management System for Public Transport",
@@ -126,6 +151,21 @@
         "solution": "We built a custom website presenting the brand story and range of beans, with an integrated webshop featuring a cart, secure checkout and order management.",
         "outcome": "A fast site that builds the brand and enables direct online coffee sales, free of intermediary commissions."
       },
+      "dentique": {
+        "challenge": "An esthetic dental clinic needed a website that conveys the calm, premium feel of the clinic itself and gives patients confidence before their first visit.",
+        "solution": "We're building a React and TypeScript site with photos of the real interior, an overview of specialties, interactive before/after smile comparisons and a simple contact form.",
+        "outcome": "The site is in its final stage of development — the goal is for patients to feel the clinic's atmosphere online and book an appointment with ease."
+      },
+      "perfectflow": {
+        "challenge": "A flooring and interior finishing company from Split needed a website that clearly presents its services and the quality of its work, and encourages inquiries.",
+        "solution": "We built a fast static site in Astro with a services overview, a gallery of completed work in photos and video, a description of the process and prominent phone and WhatsApp contact.",
+        "outcome": "A lightweight site that loads quickly on mobile and shows potential clients the work in one place, making it easy to get in touch."
+      },
+      "slavensgarden": {
+        "challenge": "A paving contractor from Split needed a website that shows the quality of its work and turns satisfied customers' word of mouth into new enquiries.",
+        "solution": "We built a fast static site in Astro with a design derived from the logo: the paving pattern and green arc run through the whole page. It includes a services overview, a photo gallery of completed work, references and reviews transcribed verbatim from Trebam.hr.",
+        "outcome": "A site that conveys trust at first glance and lets clients request a quote in a few clicks, with all the details the contractor needs to price the job."
+      },
       "apartmani": {
         "challenge": "Seaview apartments needed a site that convinces a guest within seconds and guides them toward a booking enquiry.",
         "solution": "A Mediterranean-toned design with an interactive gallery, a view of each apartment and integrated Google Maps, all optimised for mobile.",
@@ -140,6 +180,24 @@
         "challenge": "A family guesthouse near Plitvice needed a site highlighting its proximity to the national park and its homemade offering.",
         "solution": "We created a clear overview of the rooms, home cooking and surrounding nature, with all the info guests planning a park visit need.",
         "outcome": "A site that answers every guest question in one place and encourages direct contact with the guesthouse."
+      },
+      "kruna": {
+        "tagsLabel": "What we did",
+        "sections": [
+          {
+            "title": "The idea",
+            "text": "There's a crown on the Croatian coat of arms — yet nobody wears it. Croatian fans have proudly worn the red-and-white checkerboard for decades, and it remains our symbol, but the crown above it, on the same coat of arms, never found its place in the stands. So we decided to take it from the coat of arms and put it on fans' heads."
+          },
+          {
+            "title": "The crown",
+            "text": "The crown's points carry the historic arms from the crown of the Croatian coat of arms — the oldest Croatian arms, Dubrovnik, Dalmatia, Istria and Slavonia. Made of card, 600 mm long and 128 mm tall, it goes together in seconds with a self-adhesive strip. For a child's size, simply cut off one point."
+          },
+          {
+            "title": "From sketch to shop",
+            "text": "We conceived and designed the crown from scratch — from the first sketches and several shape variants through to print-ready files. To sell it, we built a webshop at kruna.vreva.hr with Shopify checkout and delivery across the European Union. The crowns come in packs of 3, 10 and 50, and shops and fan stalls can order them wholesale.",
+            "siteShot": true
+          }
+        ]
       },
       "flexportal": {
         "challenge": "Sympower was building its own platform for balancing the energy grid — a complex system with multiple user types, clients and resources.",

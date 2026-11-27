@@ -16,6 +16,18 @@ const projectMetadata = {
     title: 'Webshop za CHI Specialty Coffee',
     description: 'Custom web stranica i webshop za pržionicu specialty kave — prikaz brenda, asortiman zrna i online kupovina s košaricom i plaćanjem.',
   },
+  dentique: {
+    title: 'Web stranica za dentalnu polikliniku Dentique',
+    description: 'Elegantna web stranica za polikliniku estetske dentalne medicine — interijer klinike, specijalizacije, before/after usporedbe osmijeha i kontakt forma.',
+  },
+  perfectflow: {
+    title: 'Web stranica za podopolagačke radove — Perfect Flow',
+    description: 'Brza web stranica za tvrtku za podopolagačke i interijerske radove iz Splita — usluge, galerija radova s videima i brz kontakt.',
+  },
+  slavensgarden: {
+    title: "Web stranica za popločavanje dvorišta — Slaven's Garden",
+    description: 'Web stranica za tvrtku za popločavanje dvorišta i terasa iz Splita — dizajn iz logotipa, galerija radova, recenzije kupaca i brz upit za ponudu.',
+  },
   apartmani: {
     title: 'Web stranica za apartmane na Cresu',
     description: 'Web stranica za apartmane s pogledom na more u Cresu — mediteranski dizajn, galerija i direktne rezervacije bez provizija.',
@@ -27,6 +39,10 @@ const projectMetadata = {
   otooles: {
     title: 'Web stranica za pansion na Plitvicama',
     description: 'Web stranica za obiteljski pansion kraj Plitvičkih jezera — prikaz soba, domaće kuhinje i blizine nacionalnog parka.',
+  },
+  kruna: {
+    title: 'Hrvatske navijačke krune — navijački rekvizit iz hrvatskog grba',
+    description: 'Vrevin vlastiti proizvod: kartonska navijačka kruna inspirirana krunom iz hrvatskog grba. Od ideje i dizajna do tiska i Shopify webshopa.',
   },
   flexportal: {
     title: 'FlexPortal — platforma za balansiranje energetske mreže',

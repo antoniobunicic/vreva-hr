@@ -24,7 +24,7 @@
       ]
     },
     "ai": {
-      "title": "AI Integration for Business",
+      "title": "AI Automation and Integration for Business",
       "description": "AI chatbots, process automation and artificial intelligence tailored to your business.",
       "capabilities": [
         "AI chatbot for your website",
@@ -65,7 +65,7 @@
   "dropdown": {
     "webdev": "Web Development",
     "fullstack": "Software Development",
-    "ai": "AI Integration",
+    "ai": "AI Automation and Integration",
     "leadership": "IT Consulting"
   },
   "detail": {
@@ -795,7 +795,7 @@
       }
     },
     "ai": {
-      "hero": "AI Integration for Business",
+      "hero": "AI Automation and Integration for Business",
       "lead": "Artificial intelligence where it actually saves you time and money — connected to the tools you already use.",
       "offer": {
         "title": "What we can bring in",

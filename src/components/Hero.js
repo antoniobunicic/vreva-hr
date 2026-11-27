@@ -16,7 +16,8 @@ const showcase = [
   // in the background before they cycle into view.
   { type: 'plain', image: sensorNetworkImg, alt: 'Sensor Network', mono: true },
   { type: 'browser', image: apartmaniImg, alt: 'Apartmani Bunicic' },
-  { type: 'plain', image: krunaImg, alt: 'Kruna' },
+  // Tilted slightly clockwise so the crown sits at a jaunty angle.
+  { type: 'plain', image: krunaImg, alt: 'Kruna', rotate: 8 },
   { type: 'phone', image: otoolesImg, alt: "O'Tooles" },
   { type: 'plain', image: timetableImg, alt: 'Atron Timetable', mono: true },
   { type: 'browser', image: houseLucyImg, alt: 'House Lucy Ražanac' },
@@ -131,6 +132,7 @@ function Hero() {
                     loading={i === 0 ? undefined : 'eager'}
                     onLoad={() => loaded.current.add(i)}
                     onError={() => failed.current.add(i)}
+                    style={s.rotate ? { transform: `rotate(${s.rotate}deg)` } : undefined}
                   />
                 )}
               </div>

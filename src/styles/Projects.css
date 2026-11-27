@@ -113,56 +113,54 @@ html[data-theme="dark"] .project-client-logo img {
   letter-spacing: 0.05em;
 }
 
-.project-wip-badge {
+/* "U izradi" — a strip of yellow-and-black roadworks tape + the label in the
+   body text colour. Sits first in the tag row on cards and above the title on
+   detail pages. */
+.wip-label {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
-  margin-left: 0.75rem;
-  vertical-align: middle;
-  padding: 0.25rem 0.6rem;
-  border-radius: 4px;
-  background: rgba(var(--color-accent-rgb), 0.18);
-  color: var(--color-accent-text);
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
+  gap: 0.55em;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  line-height: 1;
+  color: var(--color-text);
 }
 
-[data-theme='dark'] .project-wip-badge {
-  background: rgba(var(--color-accent-rgb), 0.15);
-  color: var(--color-accent-text);
-}
-
-.project-wip-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: currentColor;
+.wip-label-tape {
   position: relative;
   flex-shrink: 0;
+  width: 1.9em;
+  height: 0.8em;
+  border-radius: 2px;
+  overflow: hidden;
 }
 
-.project-wip-dot::after {
+/* Stripes are 3px + 3px across a 45° line, so they repeat every 6·√2 ≈ 8.49px
+   horizontally; sliding by exactly that makes the loop seamless. */
+.wip-label-tape::before {
   content: '';
   position: absolute;
-  inset: 0;
-  border-radius: 50%;
-  background: currentColor;
-  opacity: 0.5;
-  animation: project-wip-pulse 1.6s ease-out infinite;
+  top: 0;
+  bottom: 0;
+  left: -8.49px;
+  right: 0;
+  background: repeating-linear-gradient(-45deg, var(--color-wip) 0 3px, var(--color-wip-stripe) 3px 6px);
+  animation: wip-tape-slide 1.4s linear infinite;
 }
 
-@keyframes project-wip-pulse {
-  0%   { transform: scale(1);   opacity: 0.5; }
-  100% { transform: scale(2.5); opacity: 0;   }
+@keyframes wip-tape-slide {
+  to { transform: translateX(8.49px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .project-wip-dot::after {
+  .wip-label-tape::before {
     animation: none;
   }
+}
+
+.pl-grid .project-tag.project-tag--wip {
+  color: var(--color-text);
 }
 
 /* Scrollable preview */
@@ -393,6 +391,15 @@ html[data-theme="dark"] .project-client-logo img {
 
 .pl-grid .project-image-mono img {
   padding: 2rem;
+}
+
+/* Fan crown: tilted clockwise and a little smaller, like in the hero carousel */
+.pl-grid .project-card[data-project='kruna'] .project-image img {
+  transform: rotate(8deg) scale(0.8);
+}
+
+.pl-grid .project-card-link:hover .project-card[data-project='kruna'] .project-image img {
+  transform: rotate(8deg) scale(0.83);
 }
 
 .pl-grid .angler-images {
