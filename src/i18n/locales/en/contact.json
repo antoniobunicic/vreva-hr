@@ -9,7 +9,6 @@
     "phone": "Phone number",
     "message": "Message",
     "submit": "Send",
-    "success": "Thanks for your message! We'll get back to you soon.",
     "error": "Something went wrong. Please try again."
   },
   "or": "or",
@@ -26,6 +25,12 @@
     "whatsappValue": "Send a message",
     "followLabel": "Follow us",
     "formTitle": "Send an inquiry"
+  },
+  "thanks": {
+    "title": "Thanks for your enquiry",
+    "lead": "Your message is in. We'll get back to you within 24 hours.",
+    "home": "Back to home",
+    "projects": "See our projects"
   },
   "privacyNote": "We use your details only to reply to your enquiry. See our",
   "privacyLink": "privacy policy"

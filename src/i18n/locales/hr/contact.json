@@ -9,7 +9,6 @@
     "phone": "Broj telefona",
     "message": "Poruka",
     "submit": "Pošalji",
-    "success": "Hvala na poruci! Javit ćemo se uskoro.",
     "error": "Nešto je pošlo po zlu. Pokušajte ponovno."
   },
   "or": "ili",
@@ -26,6 +25,12 @@
     "whatsappValue": "Pošaljite poruku",
     "followLabel": "Pratite nas",
     "formTitle": "Pošaljite upit"
+  },
+  "thanks": {
+    "title": "Hvala na upitu",
+    "lead": "Poruka je stigla. Javit ćemo se u roku od 24 sata.",
+    "home": "Povratak na početnu",
+    "projects": "Pogledajte projekte"
   },
   "privacyNote": "Podatke iz upita koristimo samo za odgovor na upit. Više u",
   "privacyLink": "politici privatnosti"

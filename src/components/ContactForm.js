@@ -1,22 +1,16 @@
 'use client';
 import React, { useState } from 'react';
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { useTranslation } from 'react-i18next';
-import { adsConsentGranted } from './CookieConsent';
+
+// Set before redirecting to the thank-you page, which counts the conversion
+export const ENQUIRY_SENT = 'enquiry-sent';
 
 function ContactForm({ nameLabel, source, packageName }) {
   const { t } = useTranslation('contact');
+  const router = useRouter();
   const [formStatus, setFormStatus] = useState(null);
-
-  const reportConversion = () => {
-    if (adsConsentGranted()) {
-      window.gtag('event', 'conversion', {
-        'send_to': 'AW-17959648397/Q_g3COenmPobEI356fNC',
-        'value': 1.0,
-        'currency': 'EUR',
-      });
-    }
-  };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -31,9 +25,12 @@ function ContactForm({ nameLabel, source, packageName }) {
       });
 
       if (response.ok) {
-        setFormStatus('success');
-        reportConversion();
-        form.reset();
+        try {
+          sessionStorage.setItem(ENQUIRY_SENT, '1');
+        } catch {
+          // storage blocked — the thank-you page counts it anyway
+        }
+        router.push('/kontakt/hvala/');
       } else {
         setFormStatus('error');
       }
@@ -92,9 +89,6 @@ function ContactForm({ nameLabel, source, packageName }) {
         {t('privacyNote')} <Link href="/politika-privatnosti">{t('privacyLink')}</Link>.
       </p>
 
-      {formStatus === 'success' && (
-        <p className="form-success">{t('form.success')}</p>
-      )}
       {formStatus === 'error' && (
         <p className="form-error">{t('form.error')}</p>
       )}

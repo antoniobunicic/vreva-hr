@@ -220,13 +220,6 @@
   align-self: center;
 }
 
-.form-success {
-  /* success speaks in the brand's own accent (olive on light, lime on dark) */
-  color: var(--color-accent-text);
-  font-weight: 500;
-  margin-top: 1rem;
-}
-
 .form-error {
   color: var(--color-danger);
   font-weight: 500;

@@ -28,10 +28,24 @@ function loadGoogleAds() {
   script.async = true;
   script.src = `https://www.googletagmanager.com/gtag/js?id=${ADS_ID}`;
   document.head.appendChild(script);
+  pendingConversions.splice(0).forEach(sendConversion);
+}
+
+// Conversions raised before the tag is loaded (gtag waits for window load,
+// or for the visitor to accept) — sent once it is, dropped if they decline
+const pendingConversions = [];
+const sendConversion = (params) => window.gtag('event', 'conversion', params);
+
+export function reportConversion(params) {
+  const choice = readChoice();
+  if (choice === 'denied') return;
+  if (choice === 'granted' && typeof window.gtag === 'function') sendConversion(params);
+  else pendingConversions.push(params);
 }
 
 // Withdrawn consent: stop the tag from using cookies and drop the ones it set
 function revokeGoogleAds() {
+  pendingConversions.length = 0;
   if (window.gtag) window.gtag('consent', 'update', consentState('denied'));
   document.cookie.split(';').forEach((c) => {
     const name = c.split('=')[0].trim();
@@ -40,11 +54,6 @@ function revokeGoogleAds() {
       document.cookie = `${name}=; Max-Age=0; path=/`;
     }
   });
-}
-
-// For conversion events: only report when the visitor has accepted
-export function adsConsentGranted() {
-  return readChoice() === 'granted' && typeof window.gtag === 'function';
 }
 
 function readChoice() {
