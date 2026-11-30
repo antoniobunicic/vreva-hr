@@ -26,5 +26,7 @@
     "whatsappValue": "Pošaljite poruku",
     "followLabel": "Pratite nas",
     "formTitle": "Pošaljite upit"
-  }
+  },
+  "privacyNote": "Podatke iz upita koristimo samo za odgovor na upit. Više u",
+  "privacyLink": "politici privatnosti"
 }

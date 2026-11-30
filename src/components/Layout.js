@@ -6,6 +6,8 @@ import Image from 'next/image';
 import { useTranslation } from 'react-i18next';
 import ThemeToggle from './ThemeToggle';
 import LanguageSwitcher from './LanguageSwitcher';
+import CookieConsent, { OPEN_COOKIE_SETTINGS } from './CookieConsent';
+import priceListFile from '../data/cjenik.json';
 import logo from '../assets/logo.svg';
 import logoDark from '../assets/logo-dark.svg';
 
@@ -345,9 +347,21 @@ function Layout({ children }) {
 
           <div className="footer-bottom">
             <p>{t('footer.copyright', { ns: 'common' })}</p>
+            <div className="footer-legal">
+              <Link href="/politika-privatnosti">{t('footer.privacy', { ns: 'common' })}</Link>
+              <Link href="/podaci-o-tvrtki">{t('footer.companyDetails', { ns: 'common' })}</Link>
+              {priceListFile.current && (
+                <a href={`/cjenik/${priceListFile.current}`} download>{t('footer.priceList', { ns: 'common' })}</a>
+              )}
+              <button type="button" onClick={() => window.dispatchEvent(new Event(OPEN_COOKIE_SETTINGS))}>
+                {t('footer.cookies', { ns: 'common' })}
+              </button>
+            </div>
           </div>
         </div>
       </footer>
+
+      <CookieConsent />
     </div>
   );
 }

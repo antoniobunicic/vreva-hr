@@ -1,0 +1,133 @@
+{
+  "privacy": {
+    "hero": "Politika privatnosti",
+    "intro": "Ova politika objašnjava koje osobne podatke prikupljamo kada posjetite vreva.hr ili nam se javite, zašto ih koristimo, s kim ih dijelimo i koja su vaša prava. Podatke obrađujemo u skladu s Općom uredbom o zaštiti podataka (GDPR) i hrvatskim propisima.",
+    "updated": "Zadnja izmjena: 30. 11. 2026.",
+    "sections": [
+      {
+        "title": "Voditelj obrade",
+        "body": [
+          "Voditelj obrade osobnih podataka je Vreva d.o.o., Grabar 114, 51557 Cres, Hrvatska, OIB 20392441672.",
+          "Za sva pitanja o privatnosti i za ostvarivanje svojih prava javite nam se na info@vreva.hr."
+        ]
+      },
+      {
+        "title": "Koje podatke prikupljamo",
+        "body": "Prikupljamo samo podatke koje nam sami pošaljete i minimalne tehničke podatke potrebne za rad stranice:",
+        "bullets": [
+          "Kontakt forma i upit za ponudu: ime ili naziv tvrtke, e-mail adresa, broj telefona (neobavezno), poruka i paket za koji se raspitujete.",
+          "Izravna komunikacija: podaci iz poruka koje nam pošaljete e-mailom, telefonom, WhatsAppom ili putem društvenih mreža.",
+          "Tehnički podaci: IP adresa, vrsta preglednika i uređaja te vrijeme pristupa, koje bilježi poslužitelj radi sigurnosti i ispravnog rada stranice.",
+          "Podaci o oglašavanju: samo ako prihvatite kolačiće, Google Ads oznaka bilježi je li posjet došao s našeg oglasa i je li poslan upit (vidi odjeljak o kolačićima)."
+        ],
+        "note": "Davanje podataka je dobrovoljno i nije zakonska ni ugovorna obveza. Bez imena, e-mail adrese i poruke ipak vam ne možemo odgovoriti na upit. Ne donosimo automatizirane odluke niti izrađujemo profile."
+      },
+      {
+        "title": "Svrha i pravna osnova",
+        "bullets": [
+          "Odgovor na upit i priprema ponude — radnje prije sklapanja ugovora na vaš zahtjev (čl. 6. st. 1. t. (b) GDPR-a).",
+          "Izvršenje ugovora i održavanje web stranice za klijente — izvršenje ugovora (čl. 6. st. 1. t. (b)).",
+          "Izdavanje računa i čuvanje poslovne dokumentacije — pravna obveza (čl. 6. st. 1. t. (c)).",
+          "Sigurnost i ispravan rad stranice — legitimni interes (čl. 6. st. 1. t. (f)).",
+          "Mjerenje uspješnosti oglašavanja putem Google Ads kolačića — vaša privola (čl. 6. st. 1. t. (a)), koju možete povući u bilo kojem trenutku."
+        ],
+        "note": "Vaše podatke ne prodajemo i ne koristimo za slanje promotivnih poruka bez vaše izričite privole."
+      },
+      {
+        "title": "Kolačići i lokalna pohrana",
+        "body": "Stranica u vašem pregledniku sprema odabranu temu (svijetla ili tamna), jezik i vaš odabir u vezi s kolačićima. Ti zapisi ostaju samo na vašem uređaju i ne šalju se nikome. Kolačiće trećih strana postavljamo tek nakon što ih prihvatite u obavijesti o kolačićima.",
+        "bullets": [
+          "Google Ads (Google Ireland Ltd.) — kolačići za mjerenje konverzija, odnosno broja upita koji su stigli preko naših oglasa. Učitavaju se samo ako kliknete „Prihvati”; ako odbijete, stranica Googleu ne šalje ništa. Više o tome kako Google koristi podatke: policies.google.com/technologies/partner-sites.",
+          "Svoj odabir možete u bilo kojem trenutku promijeniti putem poveznice „Postavke kolačića” u podnožju stranice. Kolačiće možete i obrisati ili blokirati u postavkama preglednika, a personalizaciju oglasa isključiti na adssettings.google.com. Stranica radi i bez kolačića."
+        ]
+      },
+      {
+        "title": "Kome prosljeđujemo podatke",
+        "body": "Podatke dijelimo samo s pružateljima usluga koji nam pomažu u radu stranice i koji ih obrađuju po našem nalogu:",
+        "bullets": [
+          "Netlify, Inc. — hosting web stranice.",
+          "Formspree, Inc. — dostava poruka iz kontakt forme na naš e-mail.",
+          "Google — mjerenje uspješnosti oglašavanja, samo uz vašu privolu."
+        ],
+        "note": "Neki od ovih pružatelja nalaze se u SAD-u. Prijenos podataka izvan EU-a odvija se na temelju odluke o primjerenosti (EU-US Data Privacy Framework) ili standardnih ugovornih klauzula Europske komisije. Podatke možemo dati i nadležnim tijelima kada nas na to obvezuje zakon."
+      },
+      {
+        "title": "Koliko dugo čuvamo podatke",
+        "bullets": [
+          "Upite koji ne završe suradnjom čuvamo najviše dvije godine od zadnje komunikacije, a zatim ih brišemo.",
+          "Podatke klijenata čuvamo dok traje suradnja, a računovodstvenu dokumentaciju onoliko koliko propisuje zakon.",
+          "Tehničke zapise poslužitelja i kolačiće čuvaju pružatelji usluga u rokovima navedenima u njihovim pravilima."
+        ]
+      },
+      {
+        "title": "Vaša prava",
+        "body": "U svakom trenutku možete zatražiti:",
+        "bullets": [
+          "pristup podacima koje o vama imamo i njihovu kopiju,",
+          "ispravak netočnih ili nepotpunih podataka,",
+          "brisanje podataka, kada ih više nismo dužni čuvati,",
+          "ograničenje obrade ili prijenos podataka drugom voditelju,",
+          "prigovor na obradu koja se temelji na legitimnom interesu,",
+          "povlačenje privole za kolačiće, bez utjecaja na zakonitost obrade prije povlačenja."
+        ],
+        "note": "Zahtjev pošaljite na info@vreva.hr — odgovorit ćemo najkasnije u roku od 30 dana. Ako smatrate da obrađujemo vaše podatke protivno propisima, možete podnijeti pritužbu Agenciji za zaštitu osobnih podataka (azop.hr)."
+      },
+      {
+        "title": "Sigurnost",
+        "body": "Stranica je dostupna isključivo preko šifrirane HTTPS veze, a pristup podacima iz upita imaju samo osobe koje rade na vašem projektu."
+      },
+      {
+        "title": "Izmjene politike",
+        "body": "Ovu politiku možemo povremeno izmijeniti, primjerice kada uvedemo novu uslugu ili alat. Važeća verzija uvijek je objavljena na ovoj stranici, s datumom zadnje izmjene na vrhu."
+      }
+    ]
+  },
+  "company": {
+    "hero": "Podaci o tvrtki",
+    "intro": "Podaci o društvu koje stoji iza web stranice vreva.hr.",
+    "title": "Društvo",
+    "facts": [
+      {
+        "label": "Tvrtka",
+        "value": "Vreva d.o.o."
+      },
+      {
+        "label": "Sjedište",
+        "value": "Grabar 114, 51557 Cres, Hrvatska"
+      },
+      {
+        "label": "Sud upisa",
+        "value": "Trgovački sud u Rijeci"
+      },
+      {
+        "label": "MBS",
+        "value": "040444670"
+      },
+      {
+        "label": "OIB",
+        "value": "20392441672"
+      },
+      {
+        "label": "Temeljni kapital",
+        "value": "20.000,00 kn (2.654,46 €), uplaćen u cijelosti"
+      },
+      {
+        "label": "Direktor",
+        "value": "Antonio Buničić"
+      }
+    ],
+    "contactTitle": "Kontakt",
+    "contact": [
+      {
+        "label": "E-mail",
+        "value": "info@vreva.hr",
+        "href": "mailto:info@vreva.hr"
+      },
+      {
+        "label": "Telefon",
+        "value": "+385 99 192 1567",
+        "href": "tel:+385991921567"
+      }
+    ]
+  }
+}

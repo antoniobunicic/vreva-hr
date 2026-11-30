@@ -158,7 +158,13 @@
         "title": "Website Pricing",
         "popularBadge": "Recommended",
         "requestQuote": "Request a Quote",
-        "anchorLabel": "Anchor price (10 Sep 2026)",
+        "anchorLabel": "Price on 10 Sep 2026",
+        "vat": {
+          "label": "Show prices for",
+          "business": "Businesses",
+          "consumer": "Individuals",
+          "rate": 25
+        },
         "packages": [
           {
             "name": "Basic\nCustom Website",
@@ -268,17 +274,7 @@
           ]
         },
         "csv": {
-          "label": "Download price list (CSV)",
-          "filename": "vreva-price-list.csv",
-          "separator": ",",
-          "decimal": ".",
-          "unitPackage": "package",
-          "headers": [
-            "Product or service",
-            "Unit",
-            "Price (EUR excl. VAT)",
-            "Anchor price on 10 Sep 2026 (EUR excl. VAT)"
-          ]
+          "label": "Download price list (CSV)"
         }
       },
       "featurePages": {

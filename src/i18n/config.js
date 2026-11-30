@@ -10,6 +10,7 @@ import projectsEN from './locales/en/projects.json';
 import servicesEN from './locales/en/services.json';
 import contactEN from './locales/en/contact.json';
 import articlesEN from './locales/en/articles.json';
+import legalEN from './locales/en/legal.json';
 
 // Import Croatian translations
 import commonHR from './locales/hr/common.json';
@@ -19,6 +20,7 @@ import projectsHR from './locales/hr/projects.json';
 import servicesHR from './locales/hr/services.json';
 import contactHR from './locales/hr/contact.json';
 import articlesHR from './locales/hr/articles.json';
+import legalHR from './locales/hr/legal.json';
 
 const resources = {
   en: {
@@ -28,7 +30,8 @@ const resources = {
     projects: projectsEN,
     services: servicesEN,
     contact: contactEN,
-    articles: articlesEN
+    articles: articlesEN,
+    legal: legalEN
   },
   hr: {
     common: commonHR,
@@ -37,7 +40,8 @@ const resources = {
     projects: projectsHR,
     services: servicesHR,
     contact: contactHR,
-    articles: articlesHR
+    articles: articlesHR,
+    legal: legalHR
   }
 };
 

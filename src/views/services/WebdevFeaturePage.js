@@ -5,7 +5,8 @@ import { useTranslation } from 'react-i18next';
 import ContactBlock from '../../components/ContactBlock';
 import PricingModal from '../../components/PricingModal';
 import AnchorPrice from '../../components/AnchorPrice';
-import { downloadPriceListCsv } from '../../utils/priceListCsv';
+import priceListFile from '../../data/cjenik.json';
+import { withVat } from '../../utils/vatPricing';
 
 // Webshop: one wide card under the three website packages.
 function WebshopCard({ pkg, cta, anchorLabel, active, onActivate, onSelect }) {
@@ -41,20 +42,26 @@ function WebshopCard({ pkg, cta, anchorLabel, active, onActivate, onSelect }) {
   );
 }
 
+// "+ PDV / godina", or just "/ godina" when the note is empty (consumer prices)
+const perUnit = (item) => (item.note ? `${item.note} / ${item.period}` : `/ ${item.period}`);
+
 // Web development topic pages (web po mjeri, responzivan dizajn, cijene, …).
 // Same building blocks as the service pages: hero → titled sections on the
 // 1fr / 2fr grid → (pricing packages) → links to the other topics → contact.
 function WebdevFeaturePage({ featureSlug }) {
-  const { t } = useTranslation(['services', 'common']);
+  const { t, i18n } = useTranslation(['services', 'common']);
   const [modalPackage, setModalPackage] = useState(null);
   // Highlighted pricing card — starts on the most popular (Standardna) and
   // follows the visitor's click; the "most popular" badge stays put.
   const [activeCard, setActiveCard] = useState(1);
+  // Businesses see prices + PDV (as listed); individuals see them with PDV
+  const [consumer, setConsumer] = useState(false);
 
   const page = t(`detail.webdev.featurePages.${featureSlug}`, { returnObjects: true });
   const labels = t('detail.webdev.labels', { returnObjects: true });
   const topics = t('detail.webdev.offer.items', { returnObjects: true });
-  const pricing = featureSlug === 'cijene' ? t('detail.webdev.pricing', { returnObjects: true }) : null;
+  const listPricing = featureSlug === 'cijene' ? t('detail.webdev.pricing', { returnObjects: true }) : null;
+  const pricing = listPricing && consumer ? withVat(listPricing, i18n.language) : listPricing;
   const otherTopics = topics.filter((item) => !item.href.includes(`/${featureSlug}/`));
 
   return (
@@ -72,26 +79,8 @@ function WebdevFeaturePage({ featureSlug }) {
               <li aria-current="page">{page.hero}</li>
             </ol>
           </nav>
-          {pricing?.csv ? (
-            <div className="sp-hero-row">
-              <div>
-                <h1 className="sl-title">{page.hero}</h1>
-                <p className="sl-lead sl-lead--long">{page.intro}</p>
-              </div>
-              <button
-                type="button"
-                className="btn btn-secondary sp-download"
-                onClick={() => downloadPriceListCsv(pricing)}
-              >
-                {pricing.csv.label} <span aria-hidden="true">&darr;</span>
-              </button>
-            </div>
-          ) : (
-            <>
-              <h1 className="sl-title">{page.hero}</h1>
-              <p className="sl-lead sl-lead--long">{page.intro}</p>
-            </>
-          )}
+          <h1 className="sl-title">{page.hero}</h1>
+          <p className="sl-lead sl-lead--long">{page.intro}</p>
         </header>
 
         {Array.isArray(page.sections) && page.sections.map((section) => (
@@ -110,6 +99,25 @@ function WebdevFeaturePage({ featureSlug }) {
 
         {pricing && Array.isArray(pricing.packages) && (
           <section className="container sp-section" aria-label={pricing.title}>
+            {pricing.vat && (
+              <div className="sp-vat">
+                <span className="sp-vat-label" id="sp-vat-label">{pricing.vat.label}</span>
+                <div className="sp-vat-toggle" role="group" aria-labelledby="sp-vat-label">
+                  <button type="button" aria-pressed={!consumer} onClick={() => setConsumer(false)}>
+                    <span>{pricing.vat.business}</span>
+                  </button>
+                  <button type="button" aria-pressed={consumer} onClick={() => setConsumer(true)}>
+                    <span>{pricing.vat.consumer}</span>
+                  </button>
+                </div>
+                {/* Official price list file (NN 132/2026), published by `npm run cjenik` */}
+                {pricing.csv && priceListFile.current && (
+                  <a className="sp-download" href={`/cjenik/${priceListFile.current}`} download>
+                    <span>{pricing.csv.label} <span aria-hidden="true">&darr;</span></span>
+                  </a>
+                )}
+              </div>
+            )}
             <div className="sp-grid">
               {pricing.packages.map((pkg, i) => {
                 const [name, ...rest] = pkg.name.split('\n');
@@ -172,14 +180,14 @@ function WebdevFeaturePage({ featureSlug }) {
                       </div>
                       <div className="sp-extra-pricing">
                         <p className="sp-extra-price">
-                          {item.price} <span className="sp-note">{item.note} / {item.period}</span>
+                          {item.price} <span className="sp-note">{perUnit(item)}</span>
                         </p>
                         {item.monthly && <p className="sp-extra-monthly">{item.monthly}</p>}
                         {item.notes?.map((note) => <p key={note} className="sp-extra-monthly">{note}</p>)}
                         <AnchorPrice
                           label={pricing.anchorLabel}
                           value={item.anchor}
-                          note={`${item.note} / ${item.period}`}
+                          note={perUnit(item)}
                         />
                       </div>
                     </li>

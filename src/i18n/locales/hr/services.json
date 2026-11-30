@@ -158,7 +158,13 @@
         "title": "Cijena izrade web stranica",
         "popularBadge": "Preporuka",
         "requestQuote": "Zatraži ponudu",
-        "anchorLabel": "Sidrena cijena (10. 9. 2026.)",
+        "anchorLabel": "Cijena na 10. 9. 2026.",
+        "vat": {
+          "label": "Prikaži cijene za",
+          "business": "Tvrtke i obrte",
+          "consumer": "Fizičke osobe",
+          "rate": 25
+        },
         "packages": [
           {
             "name": "Osnovna\nweb stranica po mjeri",
@@ -268,17 +274,7 @@
           ]
         },
         "csv": {
-          "label": "Preuzmi cjenik (CSV)",
-          "filename": "vreva-cjenik.csv",
-          "separator": ";",
-          "decimal": ",",
-          "unitPackage": "paket",
-          "headers": [
-            "Roba ili usluga",
-            "Mjera",
-            "Cijena (EUR bez PDV-a)",
-            "Sidrena cijena na 10. 9. 2026. (EUR bez PDV-a)"
-          ]
+          "label": "Preuzmi cjenik (CSV)"
         }
       },
       "featurePages": {

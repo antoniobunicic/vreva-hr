@@ -121,6 +121,7 @@ a.contact-channel-value:hover {
 }
 
 .contact-page-form .contact-free-badge,
+.contact-page-form .form-privacy-note,
 .contact-page-form .form-success,
 .contact-page-form .form-error {
   margin-top: 0;
@@ -153,4 +154,9 @@ a.contact-channel-value:hover {
   .contact-channel-value {
     font-size: 1.15rem;
   }
+}
+
+/* Privacy note reads as part of the line above, not a separate grid row */
+.contact-page-form .contact-form .form-privacy-note {
+  margin-top: -1.5rem;
 }

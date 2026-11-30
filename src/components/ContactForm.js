@@ -1,17 +1,19 @@
 'use client';
 import React, { useState } from 'react';
+import Link from 'next/link';
 import { useTranslation } from 'react-i18next';
+import { adsConsentGranted } from './CookieConsent';
 
 function ContactForm({ nameLabel, source, packageName }) {
   const { t } = useTranslation('contact');
   const [formStatus, setFormStatus] = useState(null);
 
   const reportConversion = () => {
-    if (typeof window.gtag === 'function') {
+    if (adsConsentGranted()) {
       window.gtag('event', 'conversion', {
         'send_to': 'AW-17959648397/Q_g3COenmPobEI356fNC',
         'value': 1.0,
-        'currency': 'HRK',
+        'currency': 'EUR',
       });
     }
   };
@@ -84,6 +86,10 @@ function ContactForm({ nameLabel, source, packageName }) {
 
       <p className="contact-free-badge">
         {t('freeBadge')}
+      </p>
+
+      <p className="form-privacy-note">
+        {t('privacyNote')} <Link href="/politika-privatnosti">{t('privacyLink')}</Link>.
       </p>
 
       {formStatus === 'success' && (

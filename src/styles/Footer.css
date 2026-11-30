@@ -138,6 +138,8 @@
 
 .footer-bottom {
   padding-top: 2rem;
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
   border-top: 1px solid var(--color-border);
   display: flex;
   justify-content: space-between;
@@ -145,10 +147,103 @@
   text-transform: uppercase;
 }
 
-.footer-bottom p {
+.footer-bottom p,
+.footer-bottom a {
   margin: 0;
   font-size: 0.72rem;
   letter-spacing: 0.05em;
+}
+
+.footer-bottom a {
+  color: var(--color-text-muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-bottom a:hover {
+  color: var(--color-accent-text);
+}
+
+/* Cookie consent — frosted-glass card, bottom right; equal-weight accept / decline */
+.cookie-consent {
+  --consent-tint: 244, 244, 240;
+  position: fixed;
+  right: var(--page-inset);
+  bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
+  z-index: 1100;
+  width: min(26rem, calc(100vw - 2 * var(--page-inset)));
+  padding: 1.5rem;
+  background: rgba(var(--consent-tint), 0.6);
+  -webkit-backdrop-filter: blur(20px) saturate(1.4);
+  backdrop-filter: blur(20px) saturate(1.4);
+  color: var(--color-text);
+  border-radius: 1rem;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.16);
+}
+
+[data-theme='dark'] .cookie-consent {
+  --consent-tint: 27, 27, 24;
+}
+
+.cookie-consent-title {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.cookie-consent-text {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.cookie-consent-text a {
+  color: var(--color-text);
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent-text);
+  text-underline-offset: 0.2em;
+}
+
+.cookie-consent-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.cookie-consent-actions .btn {
+  --btn-py: 0.7rem;
+  --btn-px: 1.4rem;
+  flex: 1;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+}
+
+/* Footer: privacy policy + cookie settings, right of the copyright */
+.footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+}
+
+.footer-bottom button {
+  padding: 0;
+  background: none;
+  border: 0;
+  font: inherit;
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  text-transform: inherit;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.footer-bottom button:hover {
+  color: var(--color-accent-text);
 }
 
 @media (max-width: 768px) {

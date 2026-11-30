@@ -1,4 +1,3 @@
-import Script from 'next/script';
 import { Geist_Mono } from 'next/font/google';
 import I18nProvider from '../src/components/I18nProvider';
 import Layout from '../src/components/Layout';
@@ -62,8 +61,13 @@ export default function RootLayout({ children }) {
               url: 'https://vreva.hr',
               logo: 'https://vreva.hr/logo.svg',
               description: 'Pristupačna i povoljna izrada web stranica i softverskih rješenja za poduzetnike u Hrvatskoj.',
+              legalName: 'Vreva d.o.o.',
+              taxID: '20392441672',
               address: {
                 '@type': 'PostalAddress',
+                streetAddress: 'Grabar 114',
+                postalCode: '51557',
+                addressLocality: 'Cres',
                 addressCountry: 'HR',
               },
             }),
@@ -71,18 +75,6 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body>
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=AW-17959648397"
-          strategy="lazyOnload"
-        />
-        <Script id="gtag-init" strategy="lazyOnload">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'AW-17959648397');
-          `}
-        </Script>
         <I18nProvider>
           <Layout>{children}</Layout>
         </I18nProvider>

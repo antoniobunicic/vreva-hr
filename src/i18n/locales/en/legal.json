@@ -1,0 +1,133 @@
+{
+  "privacy": {
+    "hero": "Privacy policy",
+    "intro": "This policy explains what personal data we collect when you visit vreva.hr or get in touch, why we use it, who we share it with and what your rights are. We process data in line with the General Data Protection Regulation (GDPR) and Croatian law.",
+    "updated": "Last updated: 30 November 2026",
+    "sections": [
+      {
+        "title": "Data controller",
+        "body": [
+          "The controller of your personal data is Vreva d.o.o., Grabar 114, 51557 Cres, Croatia, OIB 20392441672.",
+          "For any privacy question, or to exercise your rights, contact us at info@vreva.hr."
+        ]
+      },
+      {
+        "title": "What we collect",
+        "body": "We only collect the data you send us and the minimal technical data needed to run the site:",
+        "bullets": [
+          "Contact and quote forms: your name or company name, email address, phone number (optional), your message and the package you are asking about.",
+          "Direct communication: data from messages you send us by email, phone, WhatsApp or social media.",
+          "Technical data: IP address, browser and device type, and time of access, logged by the server for security and to keep the site working.",
+          "Advertising data: only if you accept cookies, the Google Ads tag records whether a visit came from our ad and whether an enquiry was sent (see the cookies section)."
+        ],
+        "note": "Providing your data is voluntary and not a legal or contractual requirement, but without your name, email address and message we can't reply to your enquiry. We do not make automated decisions or create profiles."
+      },
+      {
+        "title": "Purpose and legal basis",
+        "bullets": [
+          "Replying to your enquiry and preparing a quote — steps taken at your request before entering into a contract (Art. 6(1)(b) GDPR).",
+          "Delivering the contract and maintaining websites for clients — performance of a contract (Art. 6(1)(b)).",
+          "Invoicing and keeping business records — legal obligation (Art. 6(1)(c)).",
+          "Security and proper operation of the site — legitimate interest (Art. 6(1)(f)).",
+          "Measuring advertising performance with Google Ads cookies — your consent (Art. 6(1)(a)), which you can withdraw at any time."
+        ],
+        "note": "We do not sell your data, and we do not send you promotional messages without your explicit consent."
+      },
+      {
+        "title": "Cookies and local storage",
+        "body": "The site stores your chosen theme (light or dark), language and cookie choice in your browser. These entries stay on your device and are never sent to anyone. Third-party cookies are set only after you accept them in the cookie notice.",
+        "bullets": [
+          "Google Ads (Google Ireland Ltd.) — conversion-tracking cookies that count the enquiries that came through our ads. They load only if you click “Accept”; if you decline, the site sends nothing to Google. How Google uses this data: policies.google.com/technologies/partner-sites.",
+          "You can change your choice at any time through the “Cookie settings” link in the footer. You can also delete or block cookies in your browser settings, and turn off ad personalisation at adssettings.google.com. The site works without cookies."
+        ]
+      },
+      {
+        "title": "Who we share data with",
+        "body": "We share data only with service providers that help us run the site and process it on our behalf:",
+        "bullets": [
+          "Netlify, Inc. — website hosting.",
+          "Formspree, Inc. — delivering contact form messages to our inbox.",
+          "Google — measuring advertising performance, only with your consent."
+        ],
+        "note": "Some of these providers are based in the United States. Transfers outside the EU rely on an adequacy decision (EU-US Data Privacy Framework) or the European Commission's standard contractual clauses. We may also disclose data to public authorities where the law requires it."
+      },
+      {
+        "title": "How long we keep data",
+        "bullets": [
+          "Enquiries that don't lead to a project are kept for at most two years after our last contact, then deleted.",
+          "Client data is kept for as long as we work together, and accounting records for as long as the law requires.",
+          "Server logs and cookies are kept by the service providers for the periods set out in their own policies."
+        ]
+      },
+      {
+        "title": "Your rights",
+        "body": "At any time you can ask for:",
+        "bullets": [
+          "access to the data we hold about you and a copy of it,",
+          "correction of inaccurate or incomplete data,",
+          "erasure of your data where we are no longer required to keep it,",
+          "restriction of processing, or transfer of your data to another controller,",
+          "an objection to processing based on legitimate interest,",
+          "withdrawal of your cookie consent, without affecting processing carried out before the withdrawal."
+        ],
+        "note": "Send your request to info@vreva.hr and we will reply within 30 days. If you believe we process your data unlawfully, you can lodge a complaint with the Croatian Personal Data Protection Agency (azop.hr)."
+      },
+      {
+        "title": "Security",
+        "body": "The site is served only over an encrypted HTTPS connection, and enquiry data is accessible only to the people working on your project."
+      },
+      {
+        "title": "Changes to this policy",
+        "body": "We may update this policy from time to time, for example when we add a new service or tool. The current version is always published on this page, with the date of the last change at the top."
+      }
+    ]
+  },
+  "company": {
+    "hero": "Company details",
+    "intro": "Details of the company behind vreva.hr.",
+    "title": "Company",
+    "facts": [
+      {
+        "label": "Company name",
+        "value": "Vreva d.o.o."
+      },
+      {
+        "label": "Registered office",
+        "value": "Grabar 114, 51557 Cres, Croatia"
+      },
+      {
+        "label": "Registry court",
+        "value": "Commercial Court in Rijeka"
+      },
+      {
+        "label": "Registration no. (MBS)",
+        "value": "040444670"
+      },
+      {
+        "label": "Tax no. (OIB)",
+        "value": "20392441672"
+      },
+      {
+        "label": "Share capital",
+        "value": "HRK 20,000.00 (EUR 2,654.46), fully paid up"
+      },
+      {
+        "label": "Director",
+        "value": "Antonio Buničić"
+      }
+    ],
+    "contactTitle": "Contact",
+    "contact": [
+      {
+        "label": "Email",
+        "value": "info@vreva.hr",
+        "href": "mailto:info@vreva.hr"
+      },
+      {
+        "label": "Phone",
+        "value": "+385 99 192 1567",
+        "href": "tel:+385991921567"
+      }
+    ]
+  }
+}

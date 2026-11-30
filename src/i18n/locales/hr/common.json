@@ -14,7 +14,18 @@
     "tagline": "Digitalna prisutnost na višoj razini.",
     "services": "Usluge",
     "contact": "Kontakt",
+    "privacy": "Politika privatnosti",
+    "companyDetails": "Podaci o tvrtki",
+    "priceList": "Cjenik (CSV)",
+    "cookies": "Postavke kolačića",
     "copyright": "© 2026 Vreva. Sva prava pridržana."
   },
-  "backToHome": "Povratak na početnu"
+  "backToHome": "Povratak na početnu",
+  "cookies": {
+    "title": "Kolačići",
+    "text": "Uz vaš pristanak koristimo kolačiće Google Adsa kako bismo mjerili koliko upita stiže preko naših oglasa. Stranica radi jednako i bez njih.",
+    "more": "Politika privatnosti",
+    "accept": "Prihvati",
+    "reject": "Odbij"
+  }
 }

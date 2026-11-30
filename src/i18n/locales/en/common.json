@@ -14,7 +14,18 @@
     "tagline": "Digital presence on a higher level.",
     "services": "Services",
     "contact": "Contact",
+    "privacy": "Privacy policy",
+    "companyDetails": "Company details",
+    "priceList": "Price list (CSV)",
+    "cookies": "Cookie settings",
     "copyright": "© 2026 Vreva. All rights reserved."
   },
-  "backToHome": "Back to Home"
+  "backToHome": "Back to Home",
+  "cookies": {
+    "title": "Cookies",
+    "text": "With your consent, we use Google Ads cookies to measure how many enquiries come through our ads. The site works just the same without them.",
+    "more": "Privacy policy",
+    "accept": "Accept",
+    "reject": "Decline"
+  }
 }
