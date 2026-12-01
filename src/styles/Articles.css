@@ -148,7 +148,22 @@
   text-transform: uppercase;
 }
 
+.ac-body {
+  display: block;
+}
+
+.ac-note {
+  display: block;
+  max-width: 24ch;
+  margin-bottom: 3cqw;
+  font-size: 6cqw;
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
 .ac-value {
+  display: block;
   padding-bottom: 3cqw;
   border-bottom: 1px solid currentColor;
   font-size: 27cqw;
@@ -171,6 +186,15 @@
 
 .ac--large .ac-value {
   font-size: 24cqw;
+}
+
+/* With a lead-in line the number steps down so both fit the card */
+.ac-note + .ac-value {
+  font-size: 21cqw;
+}
+
+.ac--large .ac-note + .ac-value {
+  font-size: 19cqw;
 }
 
 /* ---------- Article page ---------- */
@@ -229,6 +253,8 @@
 
 .article-body {
   max-width: 44rem;
+  /* grid item: wide content scrolls in its own box instead of widening the page */
+  min-width: 0;
 }
 
 .article-lead {
@@ -321,8 +347,9 @@
   color: var(--color-text-muted);
 }
 
-.article-table tbody tr:last-child th,
-.article-table tbody tr:last-child td {
+/* A table with `total: true` sets its last row as the result */
+.article-table--total tbody tr:last-child th,
+.article-table--total tbody tr:last-child td {
   border-bottom: 1px solid var(--color-text);
   font-weight: 500;
   color: var(--color-text);

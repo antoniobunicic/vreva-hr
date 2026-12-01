@@ -17,6 +17,152 @@
     "poslovanje": "Poslovanje"
   },
   "articles": {
+    "baznaCijena": {
+      "title": "Dodavanje bazne (sidrene) cijene na web stranicu",
+      "excerpt": "Od 17. studenoga 2026. uz svaku cijenu mora stajati bazna cijena, a cjenik mora biti objavljen na web stranici u CSV ili XML formatu. Evo što to znači za vašu stranicu.",
+      "readTime": 4,
+      "cover": "−20 %",
+      "coverNote": "Uzmite novu stranicu s baznim cijenama i ostvarite",
+      "lead": "Ako na web stranici imate cijene proizvoda ili usluga, od 17. studenoga 2026. uz njih morate isticati i baznu cijenu, a cijeli cjenik objaviti u datoteci koju mogu čitati računalni programi. Na većini stranica to se ne rješava jednim klikom.",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Što se promijenilo"
+        },
+        {
+          "type": "p",
+          "text": "Od 17. studenoga 2026. na snazi su dva pravilnika Ministarstva gospodarstva (NN 132/2026): Pravilnik o isticanju bazne cijene proizvoda i Pravilnik o načinu objave cjenika proizvoda. Zamijenili su dosadašnje Vladine odluke o takozvanoj sidrenoj, odnosno dodatnoj cijeni, i vrijede i za robu i za usluge."
+        },
+        {
+          "type": "p",
+          "text": "Ukratko: uz svaku cijenu sada stoji i bazna cijena, a cijeli cjenik mora biti objavljen na vašoj web stranici kao strojno čitljiva datoteka."
+        },
+        {
+          "type": "h2",
+          "text": "Što je bazna cijena"
+        },
+        {
+          "type": "p",
+          "text": "Bazna cijena je vaša maloprodajna cijena na određeni datum. Koji je to datum, ovisi o tome što prodajete:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Što prodajete",
+            "Bazna cijena je cijena na dan"
+          ],
+          "rows": [
+            [
+              "Hrana, piće, kozmetika, sredstva za čišćenje i higijenu, kućanski proizvodi",
+              "2. 5. 2025."
+            ],
+            [
+              "Ostala roba i sve usluge",
+              "10. 9. 2026."
+            ],
+            [
+              "Proizvodi i usluge koje ste uveli nakon tog datuma",
+              "dan kad ste ih prvi put ponudili"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ako je proizvod tog dana bio na akciji, bazna cijena je redovna cijena prije sniženja. Za hranu i proizvode iz prve skupine to je najniža cijena u 30 dana prije akcije."
+        },
+        {
+          "type": "h2",
+          "text": "Što mora biti na web stranici"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Bazna cijena uz svaku istaknutu cijenu, na istom mjestu kao i prodajna cijena. Kod usluga na cjeniku, uz cijenu svake usluge.",
+            "U web shopu prikaz mora biti takav da se bazna cijena ne može zamijeniti s prodajnom cijenom ili cijenom po jedinici mjere.",
+            "Cijeli cjenik kao datoteka .csv ili .xml, u kodiranju UTF-8, a u CSV-u stupci odvojeni točkom sa zarezom.",
+            "Datoteka je uvijek na istoj adresi, a ime joj sadrži OIB, prodajno mjesto (ili ZA_SVA_PRODAJNA_MJESTA), vrstu cjenika, broj pohrane te datum i vrijeme.",
+            "Kad promijenite cijenu, novi cjenik mora biti objavljen najkasnije do 11 sati istoga dana, a prethodni ostaje dostupan još 15 dana."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Što ide u cjenik usluga",
+          "text": "Tri stupca, tim redom: naziv usluge, maloprodajna cijena s oznakom je li primijenjen posebni oblik prodaje te bazna cijena. Cjenik robe ima više stupaca: naziv, šifru, marku, neto količinu, jedinicu mjere, cijenu, cijenu po jedinici mjere, barkod i baznu cijenu, gdje je primjenjivo."
+        },
+        {
+          "type": "p",
+          "text": "Pravilnik ne propisuje točan natpis. Najjasnije je uz cijenu navesti datum, primjerice „Cijena na 10. 9. 2026.: 400 €“. Tako je napravljen i naš cjenik.",
+          "links": [
+            {
+              "text": "naš cjenik",
+              "href": "/usluge/izrada-web-stranica/cijene"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Na što se ne odnosi"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "cijene koje su određene posebnim propisima",
+            "popuste samo za određene skupine kupaca ili načine plaćanja",
+            "personalizirane cijene ponuđene jednom kupcu",
+            "dinamičke cijene proizvoda za koje se ne može odrediti usporediva cijena",
+            "cijene na automatima",
+            "posredničke platforme poput Bookinga ili Airbnba kad oglašavaju tuđe proizvode i usluge"
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Zašto je ovo dobar trenutak za novu stranicu"
+        },
+        {
+          "type": "p",
+          "text": "Na mnogim starijim stranicama, osobito onima na WordPress predlošcima, cijene su upisane ručno u tekst. Uz svaku dodati baznu cijenu, a nakon svake promjene ručno složiti cjenik s točnim imenom datoteke i objaviti ga do 11 sati — to je posao koji se ponavlja i u kojem je lako pogriješiti."
+        },
+        {
+          "type": "p",
+          "text": "Na stranicama koje izrađujemo cijene su upisane na jednom mjestu. Iz njih se prikazuju i prodajna i bazna cijena, a iz istih podataka nastaje i cjenik u CSV-u, uvijek na istoj adresi i s arhivom od 15 dana. Promijenite cijenu i sve ostaje usklađeno."
+        },
+        {
+          "type": "callout",
+          "title": "−20 % na izradu nove web stranice",
+          "text": "Ako vaša stranica još nije usklađena, izradit ćemo vam novu, s baznim cijenama i strojno čitljivim cjenikom ugrađenim od prvog dana, uz 20 % popusta na izradu. Ponuda vrijedi do 31. 12. 2026. — pošaljite upit putem forme ispod i popust vam je osiguran."
+        }
+      ],
+      "disclaimer": "Članak je informativan i nije pravni savjet. Podaci odgovaraju stanju na dan objave. Prije primjene provjerite službene tekstove pravilnika u Narodnim novinama.",
+      "sources": {
+        "title": "Izvori",
+        "items": [
+          {
+            "label": "Narodne novine 132/2026 — Pravilnik o isticanju bazne cijene proizvoda",
+            "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_11_132_1583.html"
+          },
+          {
+            "label": "Narodne novine 132/2026 — Pravilnik o načinu objave cjenika proizvoda",
+            "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_11_132_1584.html"
+          },
+          {
+            "label": "RRiF — Novi pravilnici o isticanju baznih cijena i objavi cjenika",
+            "url": "https://www.rrif.hr/novi_pravilnici_o_isticanju_baznih_cijena_i_objavi-2539-vijest/"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Uskladite stranicu i osvježite njezin izgled",
+        "description": "Izrađujemo moderne web stranice po mjeri, s baznim cijenama i cjenikom u skladu s novim pravilima. Javite nam se i u ponudi ćemo vam odmah obračunati 20 % popusta.",
+        "points": [
+          "−20 % na izradu nove web stranice, do 31. 12. 2026.",
+          "Bazna cijena uz svaku cijenu, u skladu s pravilnikom",
+          "Cjenik u CSV-u na stalnoj adresi, s arhivom od 15 dana",
+          "Prilagođeno mobitelu, brzo i optimizirano za Google"
+        ],
+        "secondary": "Pogledajte naš cjenik →",
+        "secondaryHref": "/usluge/izrada-web-stranica/cijene"
+      }
+    },
     "airbnbProvizija": {
       "title": "Airbnb diže proviziju iznajmljivačima na 15,5 %: što se mijenja",
       "excerpt": "Gost više ne plaća naknadu, a domaćin umjesto 3 % plaća 15,5 %. Bez promjene cijene, na noćenju od 100 eura ostajete bez 12,50 eura. Evo kako preračunati cijene.",
@@ -77,7 +223,8 @@
               "84,50 €",
               "97,00 €"
             ]
-          ]
+          ],
+          "total": true
         },
         {
           "type": "callout",
@@ -107,12 +254,22 @@
         {
           "type": "p",
           "text": "Svaka rezervacija preko vlastite stranice sada vam na noćenju od 100 eura donosi 15,50 eura više. Uz 120 noćenja godišnje to je oko 1.860 eura, što je otprilike cijena izrade dobre web stranice.",
-          "links": [{ "text": "cijena izrade dobre web stranice", "href": "/usluge/izrada-web-stranica/cijene" }]
+          "links": [
+            {
+              "text": "cijena izrade dobre web stranice",
+              "href": "/usluge/izrada-web-stranica/cijene"
+            }
+          ]
         },
         {
           "type": "p",
           "text": "Vlastita stranica ne mora zamijeniti Airbnb. Najbolje radi uz njega: gost vas nađe na platformi, a sljedeći put rezervira izravno, bez provizije i po vašim uvjetima.",
-          "links": [{ "text": "Vlastita stranica", "href": "/usluge/izrada-web-stranica/apartmani" }]
+          "links": [
+            {
+              "text": "Vlastita stranica",
+              "href": "/usluge/izrada-web-stranica/apartmani"
+            }
+          ]
         }
       ],
       "cta": {
@@ -124,7 +281,8 @@
           "Višejezično — hrvatski, engleski, njemački, talijanski",
           "Gotovo u roku od nekoliko tjedana"
         ],
-        "secondary": "Pogledajte što nudimo za apartmane i iznajmljivače →"
+        "secondary": "Pogledajte što nudimo za apartmane i iznajmljivače →",
+        "secondaryHref": "/usluge/izrada-web-stranica/apartmani"
       },
       "disclaimer": "Podaci u članku odgovaraju stanju na dan objave. Točne uvjete i datum prelaska za svoj oglas provjerite u Airbnb postavkama i u službenoj Airbnb dokumentaciji.",
       "sources": {

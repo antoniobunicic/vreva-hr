@@ -17,6 +17,152 @@
     "poslovanje": "Business"
   },
   "articles": {
+    "baznaCijena": {
+      "title": "Adding the base (anchor) price to your website",
+      "excerpt": "Since 17 November 2026, every price must be shown with its base price, and the full price list must be published on your website as a CSV or XML file. Here is what that means for your site.",
+      "readTime": 4,
+      "cover": "−20%",
+      "coverNote": "Get a new website with base prices and save",
+      "lead": "If your website shows prices for products or services, since 17 November 2026 you must also display the base price next to them and publish your full price list as a file that software can read. On most websites this isn't a one-click change.",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "What changed"
+        },
+        {
+          "type": "p",
+          "text": "Since 17 November 2026, two regulations from the Ministry of Economy have been in force (Narodne novine 132/2026): one on displaying the base price of products and one on how price lists are published. They replace the government's earlier decisions on the so-called anchor (additional) price, and they apply to both goods and services."
+        },
+        {
+          "type": "p",
+          "text": "In short: every price now comes with a base price, and your full price list must be published on your website as a machine-readable file."
+        },
+        {
+          "type": "h2",
+          "text": "What the base price is"
+        },
+        {
+          "type": "p",
+          "text": "The base price is your retail price on a specific date. Which date depends on what you sell:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "What you sell",
+            "The base price is the price on"
+          ],
+          "rows": [
+            [
+              "Food, drinks, cosmetics, cleaning and hygiene products, household products",
+              "2 May 2025"
+            ],
+            [
+              "Other goods and all services",
+              "10 September 2026"
+            ],
+            [
+              "Products and services introduced after that date",
+              "the day you first offered them"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If a product was on sale that day, the base price is the regular price before the discount. For food and the other products in the first group, it is the lowest price in the 30 days before the sale."
+        },
+        {
+          "type": "h2",
+          "text": "What your website must show"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "The base price next to every displayed price, in the same place as the retail price. For services, next to the price of each service in the price list.",
+            "In a web shop, the layout must make it impossible to confuse the base price with the retail price or the unit price.",
+            "The full price list as a .csv or .xml file, UTF-8 encoded, with CSV columns separated by semicolons.",
+            "The file always sits at the same address, and its name contains your OIB, the point of sale (or ZA_SVA_PRODAJNA_MJESTA), the type of list, a storage number, and the date and time.",
+            "When you change a price, the new list must be published by 11:00 on the same day, and the previous one stays available for another 15 days."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "What goes into a services price list",
+          "text": "Three columns, in this order: service name, retail price with a flag for whether a special form of sale applies, and base price. A goods price list has more columns: name, code, brand, net quantity, unit of measure, price, unit price, barcode and base price, where applicable."
+        },
+        {
+          "type": "p",
+          "text": "The regulation doesn't prescribe an exact label. The clearest option is to state the date next to the price, for example “Price on 10 Sept 2026: €400”. That's how our own price list works.",
+          "links": [
+            {
+              "text": "our own price list",
+              "href": "/usluge/izrada-web-stranica/cijene"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "What it doesn't cover"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "prices set by special regulations",
+            "discounts only for certain groups of customers or payment methods",
+            "personalised prices offered to a single customer",
+            "dynamic prices for products where no comparable price can be determined",
+            "prices on vending machines",
+            "intermediary platforms such as Booking.com or Airbnb when they advertise other businesses' products and services"
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Why this is a good moment for a new website"
+        },
+        {
+          "type": "p",
+          "text": "On many older websites, especially those built on WordPress templates, prices are typed by hand into the text. Adding a base price to each one, and after every change hand-building a price list with the right file name and publishing it by 11:00, is repetitive work where mistakes are easy."
+        },
+        {
+          "type": "p",
+          "text": "On the websites we build, prices are entered in one place. Both the retail and base prices are shown from there, and the CSV price list is generated from the same data, always at the same address and with a 15-day archive. Change a price and everything stays compliant."
+        },
+        {
+          "type": "callout",
+          "title": "20% off a new website",
+          "text": "If your website isn't compliant yet, we'll build you a new one with base prices and a machine-readable price list built in from day one, with 20% off the build. The offer runs until 31 December 2026 — send an enquiry through the form below and the discount is yours."
+        }
+      ],
+      "disclaimer": "This article is for information only and is not legal advice. It reflects the situation on the day of publication. Check the official texts of the regulations in Narodne novine before relying on them.",
+      "sources": {
+        "title": "Sources",
+        "items": [
+          {
+            "label": "Narodne novine 132/2026 — Regulation on displaying the base price of products (in Croatian)",
+            "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_11_132_1583.html"
+          },
+          {
+            "label": "Narodne novine 132/2026 — Regulation on publishing product price lists (in Croatian)",
+            "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_11_132_1584.html"
+          },
+          {
+            "label": "RRiF — New regulations on base prices and price lists (in Croatian)",
+            "url": "https://www.rrif.hr/novi_pravilnici_o_isticanju_baznih_cijena_i_objavi-2539-vijest/"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Get compliant and refresh your website",
+        "description": "We build modern custom websites with base prices and a price list that follow the new rules. Get in touch and we'll apply the 20% discount straight away in our quote.",
+        "points": [
+          "20% off building a new website, until 31 December 2026",
+          "Base price next to every price, as the regulation requires",
+          "CSV price list at a fixed address, with a 15-day archive",
+          "Mobile-friendly, fast and optimised for Google"
+        ],
+        "secondary": "See our prices →",
+        "secondaryHref": "/usluge/izrada-web-stranica/cijene"
+      }
+    },
     "airbnbProvizija": {
       "title": "Airbnb raises the host fee to 15.5%: what's changing",
       "excerpt": "Guests no longer pay a service fee, and hosts now pay 15.5% instead of 3%. Without a price change, you lose €12.50 on every €100 night. Here's how to recalculate your prices.",
@@ -77,7 +223,8 @@
               "€84.50",
               "€97.00"
             ]
-          ]
+          ],
+          "total": true
         },
         {
           "type": "callout",
@@ -107,12 +254,22 @@
         {
           "type": "p",
           "text": "Every booking through your own website now earns you €15.50 more on a €100 night. At 120 nights a year that's around €1,860, roughly what a good website costs to build.",
-          "links": [{ "text": "what a good website costs to build", "href": "/usluge/izrada-web-stranica/cijene" }]
+          "links": [
+            {
+              "text": "what a good website costs to build",
+              "href": "/usluge/izrada-web-stranica/cijene"
+            }
+          ]
         },
         {
           "type": "p",
           "text": "Your own site doesn't have to replace Airbnb. It works best alongside it: guests find you on the platform and book directly next time, with no commission and on your terms.",
-          "links": [{ "text": "Your own site", "href": "/usluge/izrada-web-stranica/apartmani" }]
+          "links": [
+            {
+              "text": "Your own site",
+              "href": "/usluge/izrada-web-stranica/apartmani"
+            }
+          ]
         }
       ],
       "cta": {
@@ -124,7 +281,8 @@
           "Multilingual — Croatian, English, German, Italian",
           "Delivered within a few weeks"
         ],
-        "secondary": "See what we offer for apartments and hosts →"
+        "secondary": "See what we offer for apartments and hosts →",
+        "secondaryHref": "/usluge/izrada-web-stranica/apartmani"
       },
       "disclaimer": "The information in this article reflects the state of things on the publication date. Check the exact terms and the migration date for your listing in your Airbnb settings and in Airbnb's official documentation.",
       "sources": {

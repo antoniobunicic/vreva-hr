@@ -5,6 +5,10 @@ import { JsonLd, ORG_ID, absoluteUrl, breadcrumbLd, crumbs, pageMetadata } from 
 
 // SEO title/description per article (Croatian — the default rendered locale).
 const articleMetadata = {
+  baznaCijena: {
+    title: 'Dodavanje bazne (sidrene) cijene na web stranicu',
+    description: 'Od 17. 11. 2026. uz svaku cijenu ide bazna cijena, a cjenik mora biti na webu u CSV ili XML formatu. Što to znači za vašu stranicu i kako je uskladiti.',
+  },
   airbnbProvizija: {
     title: 'Airbnb provizija 15,5 % — što se mijenja za iznajmljivače',
     description: 'Airbnb ukida podijeljenu naknadu: iznajmljivači plaćaju punih 15,5 %, gost ništa. U Hrvatskoj obavezno od 13. listopada 2026. Izračun i kako preračunati cijene.',

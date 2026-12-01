@@ -44,7 +44,7 @@ function ArticleBlock({ block }) {
     case 'table':
       return (
         <div className="article-table-wrap">
-          <table className="article-table">
+          <table className={`article-table${block.total ? ' article-table--total' : ''}`}>
             <thead>
               <tr>
                 {block.head.map((cell, i) => <th key={i} scope="col">{cell}</th>)}
@@ -144,9 +144,11 @@ function ArticleDetailPage({ articleKey }) {
             {cta.points.map((point, i) => <li key={i}>{point}</li>)}
           </ul>
         )}
-        <Link href="/usluge/izrada-web-stranica/apartmani" className="sl-text-link">
-          {cta.secondary}
-        </Link>
+        {cta.secondary && cta.secondaryHref && (
+          <Link href={cta.secondaryHref} className="sl-text-link">
+            {cta.secondary}
+          </Link>
+        )}
       </ContactBlock>
     </article>
   );

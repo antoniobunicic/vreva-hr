@@ -7,6 +7,13 @@
 
 export const articles = [
   {
+    key: 'baznaCijena',
+    slug: 'kako-dodati-baznu-cijenu-na-web-stranicu',
+    category: 'poslovanje',
+    date: '2026-12-01',
+    coverTone: 'ink',
+  },
+  {
     key: 'airbnbProvizija',
     slug: 'airbnb-provizija-15-5-posto',
     category: 'iznajmljivanje',
