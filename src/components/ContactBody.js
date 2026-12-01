@@ -3,6 +3,11 @@ import React from 'react';
 import { useTranslation } from 'react-i18next';
 import ContactForm from './ContactForm';
 
+// Google Business Profile on Maps (the listing with its reviews), by its CID
+const GOOGLE_PROFILE_URL = 'https://www.google.com/maps?cid=14177812206527428166';
+// Average rating shown on the profile — update by hand if it changes.
+const GOOGLE_RATING = 5.0;
+
 const socials = [
   {
     label: 'LinkedIn',
@@ -24,7 +29,8 @@ const socials = [
 // Shared two-column contact block (direct-contact channels + form).
 // Used by both the /kontakt page and the homepage contact section.
 function ContactBody({ source }) {
-  const { t } = useTranslation('contact');
+  const { t, i18n } = useTranslation('contact');
+  const rating = GOOGLE_RATING.toLocaleString(i18n.language, { minimumFractionDigits: 1 });
 
   return (
     <div className="contact-page-body">
@@ -54,6 +60,18 @@ function ContactBody({ source }) {
           <li className="contact-channel">
             <span className="contact-channel-label">{t('page.locationLabel')}</span>
             <span className="contact-channel-value">{t('page.location')}</span>
+          </li>
+          <li className="contact-channel">
+            <span className="contact-channel-label">{t('page.reviewsLabel')}</span>
+            <a
+              className="contact-channel-value"
+              href={GOOGLE_PROFILE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={t('page.reviewsAria', { rating })}
+            >
+              {rating} <span aria-hidden="true">★</span>
+            </a>
           </li>
         </ul>
 

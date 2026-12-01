@@ -100,7 +100,9 @@ function Hero() {
   return (
     <section id="hero" className="hero" ref={sectionRef}>
       <div className="hero-content">
-        <h1 className="hero-title">{t('title')}</h1>
+        {/* The slogan keeps the big type but isn't the page's heading — the
+            H1 (what we do, what people search for) heads the services strip. */}
+        <p className="hero-title">{t('title')}</p>
         <p className="hero-description">{t('description')}</p>
       </div>
 
@@ -145,6 +147,7 @@ function Hero() {
 
       {/* What we do, at a glance — four links along the bottom of the hero */}
       <nav className="hero-services" aria-label={t('section.title', { ns: 'services' })}>
+        <h1 className="eyebrow hero-services-title">{t('kicker')}</h1>
         {heroServices.map((service, index) => (
           <Link key={service.key} href={service.href} className="hero-service">
             <span className="hero-service-index">{String(index + 1).padStart(2, '0')}</span>

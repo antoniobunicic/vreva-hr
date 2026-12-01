@@ -22,6 +22,8 @@
     "infoTitle": "Direktan kontakt",
     "locationLabel": "Lokacija",
     "location": "Zagreb, Hrvatska",
+    "reviewsLabel": "Google recenzije",
+    "reviewsAria": "Ocjena {{rating}} od 5 — recenzije na Googleu",
     "whatsappValue": "Pošaljite poruku",
     "followLabel": "Pratite nas",
     "formTitle": "Pošaljite upit"

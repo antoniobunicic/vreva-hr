@@ -1,7 +1,10 @@
 /* ─── Hero Section ────────────────────────────────────────── */
 .hero {
   position: relative;
-  height: 80vh;
+  /* Full screen, so the next section's big title doesn't share the first
+     view with (and outsize) the slogan */
+  height: 100vh;
+  height: 100svh;
   min-height: 620px;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -259,9 +262,17 @@
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0 2rem;
   padding-bottom: 2.5rem;
-  border-top: 1px solid var(--color-text);
   position: relative;
   z-index: 2;
+}
+
+/* The page's H1 — a small label over the strip, carrying its top rule */
+.hero-services-title {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding-bottom: 0.6rem;
+  line-height: 1.4;
+  border-bottom: 1px solid var(--color-text);
 }
 
 .hero-service {

@@ -22,6 +22,8 @@
     "infoTitle": "Direct contact",
     "locationLabel": "Location",
     "location": "Zagreb, Croatia",
+    "reviewsLabel": "Google reviews",
+    "reviewsAria": "Rated {{rating}} out of 5 — reviews on Google",
     "whatsappValue": "Send a message",
     "followLabel": "Follow us",
     "formTitle": "Send an inquiry"
