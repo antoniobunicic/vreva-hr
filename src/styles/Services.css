@@ -1,15 +1,9 @@
 /* Services Section */
 .services {
-  --services-bg: #ffffff;
-  /* No hard edge under the hero: start in the hero's colour and melt into the
-     section's own background over the first few rem */
-  background: linear-gradient(to bottom, var(--color-background1) 0, var(--services-bg) 9rem);
+  /* Background comes from the homepage canvas (.home-canvas in base.css),
+     which fades to white while this section is in view */
   /* less top air than other sections so the title peeks out under the hero */
   padding-top: 4.5rem;
-}
-
-[data-theme='dark'] .services {
-  --services-bg: #0a0a0a;
 }
 
 /* ─── Editorial services list ─────────────────────────────── */

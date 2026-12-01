@@ -96,6 +96,35 @@ body {
   line-height: 1.6;
 }
 
+/* Homepage: hero, services and projects sit on one shared background that
+   eases from tone to tone as each section reaches the middle of the screen
+   (HomePageContent sets data-tone). */
+.home-canvas {
+  --home-tone-light: #ffffff;
+  background-color: var(--color-background1);
+  transition: background-color 0.9s ease;
+}
+
+[data-theme='dark'] .home-canvas {
+  --home-tone-light: #0a0a0a;
+}
+
+.home-canvas[data-tone='light'] {
+  background-color: var(--home-tone-light);
+}
+
+.home-canvas .hero,
+.home-canvas .services,
+.home-canvas .featured-projects {
+  background: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-canvas {
+    transition: none;
+  }
+}
+
 .App {
   position: relative;
 }
