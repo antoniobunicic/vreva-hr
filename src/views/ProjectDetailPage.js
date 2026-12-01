@@ -3,6 +3,7 @@ import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { useTranslation } from 'react-i18next';
+import { nicheForProject } from '../data/niches';
 import { projects, getProjectByKey } from '../data/projects';
 import LazyVideo from '../components/LazyVideo';
 import WipLabel, { WIP_LABELS } from '../components/WipLabel';
@@ -110,6 +111,15 @@ function ProjectDetailPage({ projectKey }) {
   const portraitSet = !project.video && project.gallery.length > 1
     && project.gallery.every((img) => img.height > img.width);
 
+  // The service page this project is an example of: its industry page for
+  // client websites, software development for software and apps.
+  const niche = nicheForProject(projectKey);
+  const service = niche
+    ? { href: `/usluge/izrada-web-stranica/${niche}`, label: t(`detail.webdev.niches.pages.${niche}.hero`, { ns: 'services' }) }
+    : ['software', 'mobile'].includes(project.category)
+      ? { href: '/usluge/razvoj-softvera', label: t('detail.fullstack.hero', { ns: 'services' }) }
+      : null;
+
   // Next project in /projekti order, wrapping around at the end
   const index = projects.findIndex((p) => p.key === projectKey);
   const next = projects[(index + 1) % projects.length];
@@ -133,12 +143,12 @@ function ProjectDetailPage({ projectKey }) {
         <p className="sl-lead sl-lead--long">{description}</p>
 
         {/* Key facts at a glance: client (logo), type of work, technologies */}
-        <dl className={`pd-facts${project.logo ? '' : ' pd-facts--no-client'}`}>
+        <dl className={`pd-facts${project.logo ? '' : ' pd-facts--no-client'}${service ? ' pd-facts--service' : ''}`}>
           {project.logo && (
             <div className="pd-fact">
               <dt>{l('client')}</dt>
               <dd className="pd-fact-client">
-                <Image src={project.logo} alt="" />
+                <Image src={project.logo} alt={project.client} />
               </dd>
             </div>
           )}
@@ -146,6 +156,12 @@ function ProjectDetailPage({ projectKey }) {
             <dt>{l('type')}</dt>
             <dd>{t(`categories.${project.category}`)}</dd>
           </div>
+          {service && (
+            <div className="pd-fact">
+              <dt>{l('service')}</dt>
+              <dd><Link href={service.href} className="pd-fact-link">{service.label}</Link></dd>
+            </div>
+          )}
           {tags.length > 0 && (
             <div className="pd-fact">
               <dt>{tagsLabel}</dt>

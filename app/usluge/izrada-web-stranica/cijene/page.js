@@ -1,13 +1,20 @@
 import WebdevFeaturePage from '../../../../src/views/services/WebdevFeaturePage';
+import { JsonLd, pageMetadata, webdevFeatureLd } from '../../../../src/utils/seo';
 
-export const metadata = {
+const path = '/usluge/izrada-web-stranica/cijene/';
+const description = 'Okvirne cijene izrade web stranice: od 50 €/mj pretplate do 3.000 € za poslovnu stranicu. Transparentno, bez skrivenih troškova. Zatražite točnu ponudu.';
+
+export const metadata = pageMetadata({
   title: 'Cijena izrade web stranice — transparentni paketi',
-  description: 'Okvirne cijene izrade web stranice: od 50 €/mj pretplate do 3.000 € za poslovnu stranicu. Transparentno, bez skrivenih troškova. Zatražite točnu ponudu.',
-  alternates: {
-    canonical: 'https://vreva.hr/usluge/izrada-web-stranica/cijene/',
-  },
-};
+  description,
+  path,
+});
 
 export default function Page() {
-  return <WebdevFeaturePage featureSlug="cijene" />;
+  return (
+    <>
+      <JsonLd nodes={webdevFeatureLd({ section: 'featurePages', slug: 'cijene', description, path })} />
+      <WebdevFeaturePage featureSlug="cijene" />
+    </>
+  );
 }

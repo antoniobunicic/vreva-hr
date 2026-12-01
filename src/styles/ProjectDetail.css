@@ -149,6 +149,27 @@
   grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
 }
 
+/* One more column for the service link */
+.pd-facts--service {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 2fr);
+}
+
+.pd-facts--no-client.pd-facts--service {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 2.5fr);
+}
+
+.pd-fact-link {
+  color: inherit;
+  text-decoration: none;
+  background: linear-gradient(var(--color-accent), var(--color-accent)) 0 100% / 100% 2px no-repeat;
+  transition: background-size 0.3s ease;
+}
+
+.pd-fact-link:hover {
+  background-size: 100% 100%;
+  color: var(--color-on-accent);
+}
+
 .pd-fact dt {
   margin-bottom: 0.6rem;
   font-family: var(--font-mono);
@@ -327,7 +348,9 @@
   }
 
   .pd-facts,
-  .pd-facts--no-client {
+  .pd-facts--no-client,
+  .pd-facts--service,
+  .pd-facts--no-client.pd-facts--service {
     grid-template-columns: 1fr 1fr;
     gap: 1.5rem;
     margin-top: 2.25rem;

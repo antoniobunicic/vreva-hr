@@ -1,6 +1,7 @@
 import { Geist_Mono } from 'next/font/google';
 import I18nProvider from '../src/components/I18nProvider';
 import Layout from '../src/components/Layout';
+import { HOME_DESCRIPTION, HOME_TITLE, JsonLd, SITE_URL, organizationLd, websiteLd } from '../src/utils/seo';
 import '../src/styles/index.css';
 
 const geistMono = Geist_Mono({
@@ -12,11 +13,11 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: {
-    default: 'Vreva - Izrada web stranica za poduzetnike, apartmane, iznajmljivanje, cijena, Zagreb',
+    default: HOME_TITLE,
     template: '%s | Vreva',
   },
-  description: 'Pristupačna i povoljna izrada web stranica i softverskih rješenja. Razvoj modernih web aplikacija uz najnovije tehnologije i AI.',
-  metadataBase: new URL('https://vreva.hr'),
+  description: HOME_DESCRIPTION,
+  metadataBase: new URL(SITE_URL),
   openGraph: {
     type: 'website',
     locale: 'hr_HR',
@@ -26,7 +27,7 @@ export const metadata = {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Vreva - Izrada web stranica',
+        alt: 'Vreva — izrada web stranica i softvera',
       },
     ],
   },
@@ -51,28 +52,7 @@ export default function RootLayout({ children }) {
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
         <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
         <meta name="theme-color" content="#f4f4f0" />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              '@context': 'https://schema.org',
-              '@type': 'Organization',
-              name: 'Vreva',
-              url: 'https://vreva.hr',
-              logo: 'https://vreva.hr/logo.svg',
-              description: 'Pristupačna i povoljna izrada web stranica i softverskih rješenja za poduzetnike u Hrvatskoj.',
-              legalName: 'Vreva d.o.o.',
-              taxID: '20392441672',
-              address: {
-                '@type': 'PostalAddress',
-                streetAddress: 'Grabar 114',
-                postalCode: '51557',
-                addressLocality: 'Cres',
-                addressCountry: 'HR',
-              },
-            }),
-          }}
-        />
+        <JsonLd nodes={[organizationLd, websiteLd]} />
       </head>
       <body>
         <I18nProvider>

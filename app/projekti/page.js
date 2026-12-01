@@ -1,20 +1,17 @@
 import Projects from '../../src/components/Projects';
+import { JsonLd, breadcrumbLd, crumbs, pageMetadata } from '../../src/utils/seo';
 
-export const metadata = {
-  title: 'Projekti',
-  description: 'Pregled projekata koje smo razvili — web stranice, softver po mjeri i mobilne aplikacije.',
-  alternates: {
-    canonical: 'https://vreva.hr/projekti/',
-  },
-  openGraph: {
-    title: 'Projekti — Vreva',
-    description: 'Pregled projekata koje smo razvili — web stranice, softver po mjeri i mobilne aplikacije.',
-    url: 'https://vreva.hr/projekti/',
-    images: [{ url: 'https://vreva.hr/og-image.png' }],
-    type: 'website',
-  },
-};
+export const metadata = pageMetadata({
+  title: 'Projekti — web stranice, softver i aplikacije',
+  description: 'Pregled projekata koje smo razvili: web stranice za apartmane, ugostitelje i obrtnike, webshopovi, softver po mjeri i mobilne aplikacije.',
+  path: '/projekti/',
+});
 
 export default function ProjektiPage() {
-  return <Projects />;
+  return (
+    <>
+      <JsonLd nodes={breadcrumbLd([crumbs.projects])} />
+      <Projects />
+    </>
+  );
 }

@@ -382,6 +382,18 @@
   gap: 0.6rem;
 }
 
+.article-inline-link {
+  color: inherit;
+  text-decoration: none;
+  background: linear-gradient(var(--color-accent), var(--color-accent)) 0 100% / 100% 2px no-repeat;
+  transition: background-size 0.3s ease;
+}
+
+.article-inline-link:hover {
+  background-size: 100% 100%;
+  color: var(--color-on-accent);
+}
+
 .article-sources a {
   font-size: 0.9rem;
   line-height: 1.6;

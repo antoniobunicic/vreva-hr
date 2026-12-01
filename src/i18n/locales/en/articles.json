@@ -106,11 +106,13 @@
         },
         {
           "type": "p",
-          "text": "Every booking through your own website now earns you €15.50 more on a €100 night. At 120 nights a year that's around €1,860, roughly what a good website costs to build."
+          "text": "Every booking through your own website now earns you €15.50 more on a €100 night. At 120 nights a year that's around €1,860, roughly what a good website costs to build.",
+          "links": [{ "text": "what a good website costs to build", "href": "/usluge/izrada-web-stranica/cijene" }]
         },
         {
           "type": "p",
-          "text": "Your own site doesn't have to replace Airbnb. It works best alongside it: guests find you on the platform and book directly next time, with no commission and on your terms."
+          "text": "Your own site doesn't have to replace Airbnb. It works best alongside it: guests find you on the platform and book directly next time, with no commission and on your terms.",
+          "links": [{ "text": "Your own site", "href": "/usluge/izrada-web-stranica/apartmani" }]
         }
       ],
       "cta": {

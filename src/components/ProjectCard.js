@@ -3,7 +3,7 @@ import React, { useRef, useCallback, useEffect } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useTranslation } from 'react-i18next';
-import { slugByKey } from '../data/projects';
+import { getProjectByKey, slugByKey } from '../data/projects';
 import LazyVideo from './LazyVideo';
 import WipLabel, { WIP_LABELS } from './WipLabel';
 
@@ -145,7 +145,7 @@ function ProjectCard({ projectKey, projectImage, projectVideo, clientLogo, scrol
                 <h3 className="project-title">{t(`cards.${projectKey}.title`)}</h3>
                 {clientLogo && (
                   <div className="project-client-logo">
-                    <Image src={clientLogo} alt="Client logo" />
+                    <Image src={clientLogo} alt={getProjectByKey(projectKey)?.client || ''} />
                   </div>
                 )}
                 <p className="project-description">{t(`cards.${projectKey}.description`)}</p>

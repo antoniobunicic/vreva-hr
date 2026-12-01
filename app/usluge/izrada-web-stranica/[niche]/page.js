@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 import NicheDetailPage from '../../../../src/views/services/NicheDetailPage';
-
-const validSlugs = ['ugostiteljstvo', 'apartmani', 'obrtnici', 'male-tvrtke', 'turizam', 'saloni', 'poliklinike', 'odvjetnicki-uredi', 'kulturne-ustanove', 'prijevoz', 'opcine-i-turisticke-zajednice'];
+import { nicheSlugs as validSlugs } from '../../../../src/data/niches';
+import { JsonLd, pageMetadata, webdevFeatureLd } from '../../../../src/utils/seo';
 
 const nicheMetadata = {
   ugostiteljstvo: {
@@ -46,7 +46,7 @@ const nicheMetadata = {
   },
   'opcine-i-turisticke-zajednice': {
     title: 'Web stranice za općine i turističke zajednice',
-    description: 'Izrada web stranica za općine, gradove i turističke zajednice: vijesti, dokumenti, natječaji, događanja i informacije za posjetitelje, višejezično i jednostavno za uređivanje.',
+    description: 'Web stranice za općine, gradove i turističke zajednice: vijesti, dokumenti, natječaji i događanja — višejezično i jednostavno za uređivanje.',
   },
 };
 
@@ -60,13 +60,11 @@ export async function generateMetadata({ params }) {
     return {};
   }
   const meta = nicheMetadata[niche];
-  return {
+  return pageMetadata({
     title: meta.title,
     description: meta.description,
-    alternates: {
-      canonical: `https://vreva.hr/usluge/izrada-web-stranica/${niche}/`,
-    },
-  };
+    path: `/usluge/izrada-web-stranica/${niche}/`,
+  });
 }
 
 export default async function NichePage({ params }) {
@@ -74,5 +72,16 @@ export default async function NichePage({ params }) {
   if (!validSlugs.includes(niche)) {
     notFound();
   }
-  return <NicheDetailPage niche={niche} />;
+  const ld = webdevFeatureLd({
+    section: 'niches',
+    slug: niche,
+    description: nicheMetadata[niche].description,
+    path: `/usluge/izrada-web-stranica/${niche}/`,
+  });
+  return (
+    <>
+      <JsonLd nodes={ld} />
+      <NicheDetailPage niche={niche} />
+    </>
+  );
 }

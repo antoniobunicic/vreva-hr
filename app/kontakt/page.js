@@ -1,20 +1,17 @@
 import ContactPage from '../../src/views/ContactPage';
+import { JsonLd, breadcrumbLd, pageMetadata } from '../../src/utils/seo';
 
-export const metadata = {
-  title: 'Kontakt',
+export const metadata = pageMetadata({
+  title: 'Kontakt — besplatne konzultacije',
   description: 'Javite nam se — izrada web stranica, razvoj softvera i IT savjetovanje. Email, telefon, WhatsApp ili pošaljite upit putem forme. Konzultacije su besplatne.',
-  alternates: {
-    canonical: 'https://vreva.hr/kontakt/',
-  },
-  openGraph: {
-    title: 'Kontakt — Vreva',
-    description: 'Javite nam se — izrada web stranica, razvoj softvera i IT savjetovanje. Konzultacije su besplatne i bez obveza.',
-    url: 'https://vreva.hr/kontakt/',
-    images: [{ url: 'https://vreva.hr/og-image.png' }],
-    type: 'website',
-  },
-};
+  path: '/kontakt/',
+});
 
 export default function KontaktPage() {
-  return <ContactPage />;
+  return (
+    <>
+      <JsonLd nodes={breadcrumbLd([['Kontakt', '/kontakt/']])} />
+      <ContactPage />
+    </>
+  );
 }

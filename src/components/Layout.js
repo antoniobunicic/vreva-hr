@@ -301,6 +301,11 @@ function Layout({ children }) {
                       </Link>
                     </li>
                   ))}
+                  <li>
+                    <Link href="/usluge/izrada-web-stranica/cijene">
+                      {t('footer.pricing', { ns: 'common' })}
+                    </Link>
+                  </li>
                 </ul>
               </div>
 

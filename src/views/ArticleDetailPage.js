@@ -7,6 +7,23 @@ import { getArticleByKey } from '../data/articles';
 import { formatArticleDate } from '../utils/formatDate';
 import ArticleCover from '../components/ArticleCover';
 
+// A paragraph can link phrases in its own text: `links` is a list of
+// { text, href }, where `text` is the exact phrase to turn into a link.
+function withLinks(text, links) {
+  if (!Array.isArray(links) || links.length === 0) return text;
+  const parts = [];
+  let rest = text;
+  links.forEach((link, i) => {
+    const at = rest.indexOf(link.text);
+    if (at === -1) return;
+    parts.push(rest.slice(0, at));
+    parts.push(<Link key={i} href={link.href} className="article-inline-link">{link.text}</Link>);
+    rest = rest.slice(at + link.text.length);
+  });
+  parts.push(rest);
+  return parts;
+}
+
 // Article bodies are stored as block arrays in the locale files so both
 // languages stay structurally identical and the markup lives here, not in JSON.
 function ArticleBlock({ block }) {
@@ -15,7 +32,7 @@ function ArticleBlock({ block }) {
       return <h2 className="article-heading">{block.text}</h2>;
 
     case 'p':
-      return <p className="article-paragraph">{block.text}</p>;
+      return <p className="article-paragraph">{withLinks(block.text, block.links)}</p>;
 
     case 'ul':
       return (

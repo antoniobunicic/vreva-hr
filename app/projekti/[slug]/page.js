@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import ProjectDetailPage from '../../../src/views/ProjectDetailPage';
 import { projects, getProjectBySlug } from '../../../src/data/projects';
+import { JsonLd, ORG_ID, absoluteUrl, breadcrumbLd, crumbs, pageMetadata } from '../../../src/utils/seo';
 
 // SEO title/description per project (Croatian — the default rendered locale).
 const projectMetadata = {
@@ -79,19 +80,12 @@ export async function generateMetadata({ params }) {
   const project = getProjectBySlug(slug);
   if (!project) return {};
   const meta = projectMetadata[project.key];
-  const url = `https://vreva.hr/projekti/${slug}/`;
-  return {
+  return pageMetadata({
     title: meta.title,
     description: meta.description,
-    alternates: { canonical: url },
-    openGraph: {
-      title: `${meta.title} — Vreva`,
-      description: meta.description,
-      url,
-      images: [{ url: 'https://vreva.hr/og-image.png' }],
-      type: 'article',
-    },
-  };
+    path: `/projekti/${slug}/`,
+    type: 'article',
+  });
 }
 
 export default async function ProjektPage({ params }) {
@@ -100,5 +94,24 @@ export default async function ProjektPage({ params }) {
   if (!project) {
     notFound();
   }
-  return <ProjectDetailPage projectKey={project.key} />;
+  const meta = projectMetadata[project.key];
+  const path = `/projekti/${slug}/`;
+  return (
+    <>
+      <JsonLd
+        nodes={[
+          {
+            '@type': 'CreativeWork',
+            name: meta.title,
+            description: meta.description,
+            url: absoluteUrl(path),
+            inLanguage: 'hr',
+            creator: { '@id': ORG_ID },
+          },
+          breadcrumbLd([crumbs.projects, [meta.title, path]]),
+        ]}
+      />
+      <ProjectDetailPage projectKey={project.key} />
+    </>
+  );
 }

@@ -11,6 +11,8 @@ export const articles = [
     slug: 'airbnb-provizija-15-5-posto',
     category: 'iznajmljivanje',
     date: '2026-08-19',
+    // Set `updated: 'YYYY-MM-DD'` after a meaningful edit — it becomes the
+    // article's dateModified and its sitemap lastmod.
     // Typographic cover: the headline number lives in the locale files
     // (articles.<key>.cover); tone picks the colourway ('lime' | 'ink').
     coverTone: 'lime',

@@ -106,11 +106,13 @@
         },
         {
           "type": "p",
-          "text": "Svaka rezervacija preko vlastite stranice sada vam na noćenju od 100 eura donosi 15,50 eura više. Uz 120 noćenja godišnje to je oko 1.860 eura, što je otprilike cijena izrade dobre web stranice."
+          "text": "Svaka rezervacija preko vlastite stranice sada vam na noćenju od 100 eura donosi 15,50 eura više. Uz 120 noćenja godišnje to je oko 1.860 eura, što je otprilike cijena izrade dobre web stranice.",
+          "links": [{ "text": "cijena izrade dobre web stranice", "href": "/usluge/izrada-web-stranica/cijene" }]
         },
         {
           "type": "p",
-          "text": "Vlastita stranica ne mora zamijeniti Airbnb. Najbolje radi uz njega: gost vas nađe na platformi, a sljedeći put rezervira izravno, bez provizije i po vašim uvjetima."
+          "text": "Vlastita stranica ne mora zamijeniti Airbnb. Najbolje radi uz njega: gost vas nađe na platformi, a sljedeći put rezervira izravno, bez provizije i po vašim uvjetima.",
+          "links": [{ "text": "Vlastita stranica", "href": "/usluge/izrada-web-stranica/apartmani" }]
         }
       ],
       "cta": {

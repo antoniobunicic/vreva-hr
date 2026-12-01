@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import ArticleDetailPage from '../../../src/views/ArticleDetailPage';
 import { articles, getArticleBySlug } from '../../../src/data/articles';
+import { JsonLd, ORG_ID, absoluteUrl, breadcrumbLd, crumbs, pageMetadata } from '../../../src/utils/seo';
 
 // SEO title/description per article (Croatian — the default rendered locale).
 const articleMetadata = {
@@ -19,20 +20,13 @@ export async function generateMetadata({ params }) {
   const article = getArticleBySlug(slug);
   if (!article) return {};
   const meta = articleMetadata[article.key];
-  const url = `https://vreva.hr/aktualno/${slug}/`;
-  return {
+  return pageMetadata({
     title: meta.title,
     description: meta.description,
-    alternates: { canonical: url },
-    openGraph: {
-      title: `${meta.title} — Vreva`,
-      description: meta.description,
-      url,
-      images: [{ url: 'https://vreva.hr/og-image.png' }],
-      type: 'article',
-      publishedTime: article.date,
-    },
-  };
+    path: `/aktualno/${slug}/`,
+    type: 'article',
+    publishedTime: article.date,
+  });
 }
 
 export default async function ClanakPage({ params }) {
@@ -43,31 +37,26 @@ export default async function ClanakPage({ params }) {
   }
 
   const meta = articleMetadata[article.key];
-  const url = `https://vreva.hr/aktualno/${slug}/`;
+  const path = `/aktualno/${slug}/`;
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
+      <JsonLd
+        nodes={[
+          {
             '@type': 'NewsArticle',
             headline: meta.title,
             description: meta.description,
             datePublished: article.date,
-            dateModified: article.date,
+            dateModified: article.updated || article.date,
             inLanguage: 'hr',
-            image: 'https://vreva.hr/og-image.png',
-            mainEntityOfPage: { '@type': 'WebPage', '@id': url },
-            author: { '@type': 'Organization', name: 'Vreva', url: 'https://vreva.hr' },
-            publisher: {
-              '@type': 'Organization',
-              name: 'Vreva',
-              logo: { '@type': 'ImageObject', url: 'https://vreva.hr/logo.svg' },
-            },
-          }),
-        }}
+            image: absoluteUrl('/og-image.png'),
+            mainEntityOfPage: absoluteUrl(path),
+            author: { '@id': ORG_ID },
+            publisher: { '@id': ORG_ID },
+          },
+          breadcrumbLd([crumbs.news, [meta.title, path]]),
+        ]}
       />
       <ArticleDetailPage articleKey={article.key} />
     </>
